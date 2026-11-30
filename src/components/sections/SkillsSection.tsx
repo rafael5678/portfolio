@@ -1,6 +1,5 @@
-'use client';
+﻿'use client';
 
-import { Skills } from '@/types';
 import { skills } from '@/data/constants';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { translations } from '@/data/translations';
@@ -8,6 +7,14 @@ import { translations } from '@/data/translations';
 export const SkillsSection = () => {
   const { language } = useLanguage();
   const t = translations[language].skillsSection;
+
+  const categories = [
+    { id: 'backend', title: t.backend, items: skills.backend },
+    { id: 'cloudDevops', title: t.cloudDevops, items: skills.cloudDevops },
+    { id: 'database', title: t.database, items: skills.database },
+    { id: 'aiTools', title: t.aiTools, items: skills.aiTools },
+    { id: 'frontend', title: t.frontend, items: skills.frontend }
+  ];
 
   return (
     <section id="habilidades" className="py-16 bg-secondary/30">
@@ -24,24 +31,19 @@ export const SkillsSection = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8 md:gap-10 lg:gap-12 max-w-4xl sm:max-w-5xl md:max-w-6xl lg:max-w-7xl mx-auto">
-          <div>
-            <h3 className="mb-8 text-center text-xl md:text-2xl lg:text-3xl text-foreground font-medium">{t.backend}</h3>
-            <div className="space-y-5">
-              {skills.backend.map((skill, index) => (
-                <SkillCard key={index} skill={skill} />
-              ))}
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7 md:gap-8 max-w-6xl mx-auto">
+          {categories.map((category) => (
+            <div key={category.id} className="bg-card/60 backdrop-blur-sm border border-border rounded-xl p-5 md:p-6 shadow-sm hover:border-primary/40 transition-colors">
+              <h3 className="mb-5 text-center text-lg md:text-xl text-foreground font-semibold border-b border-border/70 pb-3">
+                {category.title}
+              </h3>
+              <div className="space-y-3">
+                {category.items.map((skill, index) => (
+                  <SkillCard key={index} skill={skill} />
+                ))}
+              </div>
             </div>
-          </div>
-          
-          <div>
-            <h3 className="mb-8 text-center text-xl md:text-2xl lg:text-3xl text-foreground font-medium">{t.frontend}</h3>
-            <div className="space-y-5">
-              {skills.frontend.map((skill, index) => (
-                <SkillCard key={index} skill={skill} />
-              ))}
-            </div>
-          </div>
+          ))}
         </div>
       </div>
     </section>
@@ -54,12 +56,9 @@ interface SkillCardProps {
 
 const SkillCard = ({ skill }: SkillCardProps) => {
   return (
-    <div className="bg-card border border-border rounded-lg p-5 md:p-6 hover:shadow-lg transition-shadow">
-      <div className="flex items-center justify-center space-x-4">
-        <span className="text-3xl md:text-4xl">{skill.icon}</span>
-        <span className="text-lg md:text-xl font-medium text-foreground">{skill.name}</span>
-      </div>
+    <div className="bg-card border border-border rounded-lg p-3 sm:p-3.5 hover:shadow-md hover:border-primary/50 transition-all flex items-center space-x-3.5">
+      <span className="text-2xl sm:text-3xl flex-shrink-0">{skill.icon}</span>
+      <span className="text-sm sm:text-base font-medium text-foreground">{skill.name}</span>
     </div>
   );
 };
-

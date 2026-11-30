@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { Mail, MapPin, GraduationCap, Calendar } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
@@ -35,8 +35,8 @@ export const AboutSection = () => {
 
           <div>
             <h3 className="mb-6 text-xl md:text-2xl lg:text-3xl text-foreground font-medium">{t.personalInfo}</h3>
-                <div className="space-y-4">
-                  <div className="bg-card border border-border rounded-lg p-5 md:p-6">
+            <div className="space-y-4">
+              <div className="bg-card border border-border rounded-lg p-5 md:p-6">
                 <div className="flex items-center space-x-4">
                   <div className="p-3 border border-border rounded-md text-foreground flex-shrink-0">
                     <Mail className="w-5 h-5 md:w-6 md:h-6" />
@@ -48,52 +48,54 @@ export const AboutSection = () => {
                 </div>
               </div>
               
-                  <div className="bg-card border border-border rounded-lg p-5 md:p-6">
-                    <div className="flex items-center space-x-4">
-                      <div className="p-3 border border-border rounded-md text-foreground flex-shrink-0">
-                        <MapPin className="w-5 h-5 md:w-6 md:h-6" />
-                      </div>
-                      <div className="min-w-0 flex-1 overflow-hidden">
-                        <div className="text-base md:text-lg text-muted-foreground font-medium mb-1">{language === 'es' ? 'Ubicación' : 'Location'}</div>
-                        <div className="text-base sm:text-lg md:text-xl text-foreground break-words">{t.location}</div>
-                      </div>
-                    </div>
+              <div className="bg-card border border-border rounded-lg p-5 md:p-6">
+                <div className="flex items-center space-x-4">
+                  <div className="p-3 border border-border rounded-md text-foreground flex-shrink-0">
+                    <MapPin className="w-5 h-5 md:w-6 md:h-6" />
                   </div>
-                  
-                  <div className="bg-card border border-border rounded-lg p-5 md:p-6">
-                    <div className="flex items-center space-x-4">
-                      <div className="p-3 border border-border rounded-md text-foreground flex-shrink-0">
-                        <GraduationCap className="w-5 h-5 md:w-6 md:h-6" />
-                      </div>
-                      <div className="min-w-0 flex-1 overflow-hidden">
-                        <div className="text-base md:text-lg text-muted-foreground font-medium mb-1">{language === 'es' ? 'Universidad' : 'University'}</div>
-                        <div className="text-base sm:text-lg md:text-xl text-foreground break-words">{t.university}</div>
-                      </div>
-                    </div>
+                  <div className="min-w-0 flex-1 overflow-hidden">
+                    <div className="text-base md:text-lg text-muted-foreground font-medium mb-1">{language === 'es' ? 'Ubicación' : 'Location'}</div>
+                    <div className="text-base sm:text-lg md:text-xl text-foreground break-words">{t.location}</div>
                   </div>
-                  
-                  <div className="bg-card border border-border rounded-lg p-5 md:p-6">
-                    <div className="flex items-center space-x-4">
-                      <div className="p-3 border border-border rounded-md text-foreground flex-shrink-0">
-                        <Calendar className="w-5 h-5 md:w-6 md:h-6" />
-                      </div>
-                      <div className="min-w-0 flex-1 overflow-hidden">
-                        <div className="text-base md:text-lg text-muted-foreground font-medium mb-1">{language === 'es' ? 'Experiencia' : 'Experience'}</div>
-                        <div className="text-base sm:text-lg md:text-xl text-foreground break-words">{language === 'es' ? '2 años académicos' : '2 academic years'}</div>
-                      </div>
-                    </div>
+                </div>
+              </div>
+              
+              <div className="bg-card border border-border rounded-lg p-5 md:p-6">
+                <div className="flex items-center space-x-4">
+                  <div className="p-3 border border-border rounded-md text-foreground flex-shrink-0">
+                    <GraduationCap className="w-5 h-5 md:w-6 md:h-6" />
                   </div>
+                  <div className="min-w-0 flex-1 overflow-hidden">
+                    <div className="text-base md:text-lg text-muted-foreground font-medium mb-1">{language === 'es' ? 'Universidad' : 'University'}</div>
+                    <div className="text-base sm:text-lg md:text-xl text-foreground break-words">{t.university}</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="bg-card border border-border rounded-lg p-5 md:p-6">
+                <div className="flex items-center space-x-4">
+                  <div className="p-3 border border-border rounded-md text-foreground flex-shrink-0">
+                    <Calendar className="w-5 h-5 md:w-6 md:h-6" />
+                  </div>
+                  <div className="min-w-0 flex-1 overflow-hidden">
+                    <div className="text-base md:text-lg text-muted-foreground font-medium mb-1">{language === 'es' ? 'Formación' : 'Education'}</div>
+                    <div className="text-base sm:text-lg md:text-xl text-foreground break-words">{language === 'es' ? '7° Semestre (UCC)' : '7th Semester (UCC)'}</div>
+                  </div>
+                </div>
+              </div>
             </div>
 
             <div className="mt-6 bg-accent/50 border border-border rounded-lg p-5 md:p-6">
-              <h4 className="mb-3 text-base md:text-lg font-medium text-foreground">{language === 'es' ? 'Estado Actual' : 'Current Status'}</h4>
+              <h4 className="mb-3 text-base md:text-lg font-medium text-foreground">{language === 'es' ? 'Estado Actual y Enfoque' : 'Current Status & Focus'}</h4>
               <p className="text-base md:text-lg text-muted-foreground mb-4">
                 {t.currentlyStudying}
               </p>
               <div className="flex flex-wrap gap-2">
-                <span className="inline-flex items-center px-3 py-1.5 text-base md:text-lg font-medium rounded-full bg-secondary text-secondary-foreground">{language === 'es' ? 'Estudiante' : 'Student'}</span>
-                <span className="inline-flex items-center px-3 py-1.5 text-base md:text-lg font-medium rounded-full bg-secondary text-secondary-foreground">Backend</span>
-                <span className="inline-flex items-center px-3 py-1.5 text-base md:text-lg font-medium rounded-full bg-secondary text-secondary-foreground">Frontend</span>
+                <span className="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-medium rounded-full bg-primary/10 text-primary border border-primary/20">Microservicios</span>
+                <span className="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-medium rounded-full bg-secondary text-secondary-foreground">Java & Spring Boot</span>
+                <span className="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-medium rounded-full bg-secondary text-secondary-foreground">gRPC & Azure</span>
+                <span className="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-medium rounded-full bg-secondary text-secondary-foreground">PostgreSQL / Supabase</span>
+                <span className="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-medium rounded-full bg-secondary text-secondary-foreground">Cursor AI & Gemini</span>
               </div>
             </div>
           </div>
@@ -102,4 +104,3 @@ export const AboutSection = () => {
     </section>
   );
 };
-

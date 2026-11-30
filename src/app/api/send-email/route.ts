@@ -1,16 +1,12 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { Resend } from 'resend';
 
-// Inicializar Resend con tu API key
-const resend = new Resend(process.env.RESEND_API_KEY);
+export const dynamic = 'force-dynamic';
 
 export async function POST(request: NextRequest) {
-  // Email del usuario (siempre recibirá una copia) - Definido al inicio para usar en catch
   const userEmail = process.env.CONTACT_EMAIL || 'juanrafaelcalzada1087@gmail.com';
-  // Email remitente de Resend - Definido al inicio para usar en catch
   const fromEmail = process.env.RESEND_FROM_EMAIL || 'onboarding@resend.dev';
   
-  // Variables declaradas fuera del try para uso en catch
   let toEmail: string | undefined = undefined;
   let name: string = '';
   let email: string = '';
@@ -43,7 +39,8 @@ export async function POST(request: NextRequest) {
     }
 
     // Verificar si Resend está configurado
-    if (!process.env.RESEND_API_KEY || process.env.RESEND_API_KEY === 'tu_resend_api_key_aqui') {
+    const apiKey = process.env.RESEND_API_KEY;
+    if (!apiKey || apiKey === 'tu_resend_api_key_aqui') {
       return NextResponse.json(
         { 
           error: 'Resend API key no está configurada. Por favor, configura RESEND_API_KEY en tus variables de entorno.',
@@ -53,11 +50,13 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    const resend = new Resend(apiKey);
+
     // Enviar el email usando Resend - Siempre a tu correo
     const data = await resend.emails.send({
       from: `Portafolio <${fromEmail}>`,
-      to: [userEmail], // Siempre enviar a tu correo
-      replyTo: email, // El email del usuario que te contacta - puedes responder directamente
+      to: [userEmail],
+      replyTo: email,
       subject: `Nuevo mensaje de contacto: ${subject}`,
       html: `
         <!DOCTYPE html>
@@ -92,7 +91,7 @@ export async function POST(request: NextRequest) {
                   <span class="email-value">${email}</span>
                 </div>
                 <div class="info-box">
-                  <span class="label">📝 Asunto:</span>
+                  <span class="label">📌 Asunto:</span>
                   <span class="value">${subject}</span>
                 </div>
                 <div class="message-box">
@@ -124,8 +123,6 @@ export async function POST(request: NextRequest) {
 
   } catch (error: any) {
     console.error('Error al enviar email:', error);
-    
-    // Mensajes de error más específicos
     let userFriendlyMessage = 'Error al enviar el correo. Por favor, verifica la configuración.';
     
     if (error.message) {
@@ -148,4 +145,3 @@ export async function POST(request: NextRequest) {
     );
   }
 }
-

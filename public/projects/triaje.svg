@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="triageGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#0369a1" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#triageGrad)" />
+  
+  <!-- Grid overlay -->
+  <g opacity="0.1" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="75" x2="800" y2="75" />
+    <line x1="0" y1="150" x2="800" y2="150" />
+    <line x1="0" y1="225" x2="800" y2="225" />
+    <line x1="0" y1="300" x2="800" y2="300" />
+    <line x1="0" y1="375" x2="800" y2="375" />
+    <line x1="100" y1="0" x2="100" y2="450" />
+    <line x1="200" y1="0" x2="200" y2="450" />
+    <line x1="300" y1="0" x2="300" y2="450" />
+    <line x1="400" y1="0" x2="400" y2="450" />
+    <line x1="500" y1="0" x2="500" y2="450" />
+    <line x1="600" y1="0" x2="600" y2="450" />
+    <line x1="700" y1="0" x2="700" y2="450" />
+  </g>
+
+  <!-- ECG Line Graphic -->
+  <path d="M 50,225 L 250,225 L 280,180 L 310,270 L 340,130 L 370,300 L 400,200 L 430,240 L 460,225 L 750,225" 
+        fill="none" stroke="url(#pulseGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Hospital Cross Icon Circle -->
+  <g transform="translate(100, 70)">
+    <circle cx="45" cy="45" r="40" fill="#0284c7" opacity="0.4" />
+    <circle cx="45" cy="45" r="32" fill="#0369a1" />
+    <rect x="40" y="25" width="10" height="40" rx="3" fill="#ffffff" />
+    <rect x="25" y="40" width="40" height="10" rx="3" fill="#ffffff" />
+  </g>
+
+  <!-- Badges Top Right -->
+  <g transform="translate(480, 50)">
+    <rect x="0" y="0" width="130" height="32" rx="16" fill="#0e7490" opacity="0.8" />
+    <text x="65" y="21" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" text-anchor="middle">MICROSERVICIOS</text>
+    
+    <rect x="145" y="0" width="145" height="32" rx="16" fill="#0284c7" opacity="0.8" />
+    <text x="217" y="21" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" text-anchor="middle">AZURE + GEMINI</text>
+  </g>
+
+  <!-- Main Title & Details -->
+  <text x="80" y="320" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="800" letter-spacing="-1">TriageIA</text>
+  <text x="80" y="360" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="600">Sistema Hospitalario Inteligente de Urgencias</text>
+  
+  <g transform="translate(80, 385)">
+    <rect x="0" y="0" width="90" height="26" rx="6" fill="#ffffff" fill-opacity="0.15" />
+    <text x="45" y="18" fill="#e0f2fe" font-family="monospace" font-size="13" text-anchor="middle">Java 17</text>
+
+    <rect x="100" y="0" width="115" height="26" rx="6" fill="#ffffff" fill-opacity="0.15" />
+    <text x="157" y="18" fill="#e0f2fe" font-family="monospace" font-size="13" text-anchor="middle">Spring Boot</text>
+
+    <rect x="225" y="0" width="75" height="26" rx="6" fill="#ffffff" fill-opacity="0.15" />
+    <text x="262" y="18" fill="#e0f2fe" font-family="monospace" font-size="13" text-anchor="middle">gRPC</text>
+
+    <rect x="310" y="0" width="85" height="26" rx="6" fill="#ffffff" fill-opacity="0.15" />
+    <text x="352" y="18" fill="#e0f2fe" font-family="monospace" font-size="13" text-anchor="middle">Azure</text>
+
+    <rect x="405" y="0" width="95" height="26" rx="6" fill="#ffffff" fill-opacity="0.15" />
+    <text x="452" y="18" fill="#e0f2fe" font-family="monospace" font-size="13" text-anchor="middle">Supabase</text>
+  </g>
+</svg>

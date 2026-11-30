@@ -1,4 +1,4 @@
-// Tipos para el portafolio
+﻿// Tipos para el portafolio
 export interface MenuItem {
   id: string;
   label: string;
@@ -37,6 +37,9 @@ export interface Skill {
 
 export interface Skills {
   backend: Skill[];
+  cloudDevops: Skill[];
+  database: Skill[];
+  aiTools: Skill[];
   frontend: Skill[];
 }
 
@@ -50,7 +53,7 @@ export interface Service {
 export interface ContactFormData {
   name: string;
   email: string;
-  toEmail?: string; // Email destino opcional
+  toEmail?: string;
   subject: string;
   message: string;
 }

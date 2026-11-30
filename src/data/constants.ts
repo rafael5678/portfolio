@@ -1,17 +1,17 @@
-import { MenuItem, Theme, Project, Testimonial, Skills, Service } from '@/types';
+﻿import { MenuItem, Theme, Project, Testimonial, Skills, Service } from '@/types';
 
 export const menuItems: MenuItem[] = [
-  { id: 'inicio', label: 'Home' },
-  { id: 'cv', label: 'Resume' },
-  { id: 'sobre-mi', label: 'About' },
-  { id: 'proyectos', label: 'Projects' },
-  { id: 'testimonios', label: 'Testimonials' },
-  { id: 'experiencia', label: 'Experience' },
-  { id: 'habilidades', label: 'Skills' },
-  { id: 'servicios', label: 'Services' },
-  { id: 'estadisticas', label: 'Statistics' },
-  { id: 'logros', label: 'Achievements' },
-  { id: 'contacto', label: 'Contact' }
+  { id: 'inicio', label: 'Inicio' },
+  { id: 'cv', label: 'CV' },
+  { id: 'sobre-mi', label: 'Sobre mí' },
+  { id: 'proyectos', label: 'Proyectos' },
+  { id: 'testimonios', label: 'Testimonios' },
+  { id: 'experiencia', label: 'Experiencia' },
+  { id: 'habilidades', label: 'Habilidades' },
+  { id: 'servicios', label: 'Servicios' },
+  { id: 'estadisticas', label: 'Estadísticas' },
+  { id: 'logros', label: 'Logros' },
+  { id: 'contacto', label: 'Contacto' }
 ];
 
 export const themes: Theme[] = [
@@ -24,33 +24,33 @@ export const themes: Theme[] = [
 
 export const projects: Project[] = [
   {
-    title: "Route Tracking System",
-    description: "Route system for jogging with real-time tracking and interactive maps",
-    tech: ["JavaScript", "TypeScript", "CSS + Tailwind", "JSON"],
+    title: "TriageIA - Triaje Hospitalario Inteligente",
+    description: "Sistema de triaje hospitalario de alta concurrencia basado en arquitectura de microservicios con Spring Boot, comunicación gRPC, pasarela API Gateway, Supabase PostgreSQL y recomendación clínica con Google Gemini AI, desplegado en Microsoft Azure Container Apps.",
+    tech: ["Java 17", "Spring Boot", "Microservicios", "gRPC", "Azure", "Supabase", "Gemini AI"],
     status: "Completado",
-    type: "Académico",
-    demoUrl: "https://routes-flame-six.vercel.app",
-    repoUrl: "https://github.com/rafael5678/routes.git",
-    image: "/projects/routes-app.png"
+    type: "Producción",
+    demoUrl: "https://triaje.rafael-hospy-ecoscan.xyz/",
+    repoUrl: "https://github.com/rafael5678/Triage_backend.git",
+    image: "/projects/triaje.svg"
   },
   {
-    title: "AI for Tasks",
-    description: "AI to help you with your work if you are very lazy. Helps with English, programming, mathematics, and much more",
-    tech: ["TypeScript", "Next.js", "Tailwind CSS", "Next.js API Routes"],
+    title: "EcoScan - Clasificación Inteligente de Residuos",
+    description: "Plataforma web con modelos de visión artificial y machine learning para la identificación y clasificación automatizada de residuos sólidos en tiempo real, métricas de impacto ecológico y arquitectura cloud escalable.",
+    tech: ["React + Vite", "TypeScript", "Computer Vision", "Tailwind CSS", "PostgreSQL", "Cloud"],
     status: "Completado",
-    type: "Personal",
-    demoUrl: "https://ia-tareas.vercel.app",
-    repoUrl: "https://github.com/rafael5678/ia_tareas",
-    image: "/projects/ia-tareas.png"
+    type: "Producción",
+    demoUrl: "https://ecoscan.rafael-hospy-ecoscan.xyz/",
+    repoUrl: "https://github.com/rafael5678/Reciclaje_frotend-.git",
+    image: "/projects/ecoscan.svg"
   },
   {
-    title: "Hospy System",
-    description: "Your hospital management assistant. Complete application to manage clinical histories, medical appointments, patients, and doctors with multi-level authentication",
-    tech: ["Next.js 14", "TypeScript", "MongoDB Atlas", "Tailwind CSS", "bcryptjs"],
+    title: "Hospy - Sistema de Gestión Hospitalaria y Farmacia",
+    description: "Sistema integral para el sector salud con gestión de historias clínicas digitales, citas médicas, módulo de farmacia con control estricto de inventarios, seguridad con autenticación multi-rol RBAC y persistencia relacional.",
+    tech: ["Next.js", "TypeScript", "Java / Spring", "PostgreSQL", "Tailwind CSS", "Seguridad RBAC"],
     status: "Completado",
-    type: "Personal",
-    demoUrl: "https://hospy-kbz41pbkp-juan-rafael-s-projects.vercel.app/login",
-    repoUrl: "https://github.com/rafael5678/Hospy",
+    type: "Producción",
+    demoUrl: "https://hospy.rafael-hospy-ecoscan.xyz/",
+    repoUrl: "https://github.com/rafael5678/Proyecto_Hospital_Frotend.git",
     image: "/projects/hospy.png"
   }
 ];
@@ -58,25 +58,25 @@ export const projects: Project[] = [
 export const testimonials: Testimonial[] = [
   {
     name: "José Cotes",
-    role: "University Friend",
+    role: "Colega Universitario",
     company: "Universidad de Nariño (UDENAR)",
-    content: "He is a talented, responsible software engineer who is always willing to learn and improve. He stands out for his commitment, creativity, and great ability to solve problems.",
+    content: "Juan Rafael es un ingeniero de software talentoso, apasionado por la arquitectura y la ingeniería de alta concurrencia. Su capacidad para diseñar microservicios e integrar tecnologías cloud como Azure y Docker es de primer nivel.",
     rating: 5,
     initials: "JC"
   },
   {
     name: "Isabel Cervera",
-    role: "Work Acquaintance",
-    company: "Work Colleague",
-    content: "He's a guy who, although I haven't talked to much, is a very cheerful person who likes to lighten the mood and is very positive with both people he knows and doesn't know. Although he can be annoying hahaha, I know he's going to be a very good and responsible engineer.",
+    role: "Colega de Equipo",
+    company: "Colaboración Académica",
+    content: "Un desarrollador con una energía increíble, siempre buscando soluciones eficientes y bien estructuradas. Su dominio de herramientas de IA como Cursor y su disciplina técnica hacen que cualquier proyecto avance rápido y con calidad.",
     rating: 5,
     initials: "IC"
   },
   {
     name: "Don Jhon",
-    role: "Owner",
-    company: "Place of Residence",
-    content: "He is a responsible person, very kind, very talkative, likes to chat and converse. I can say that regardless of what happens, he will try to keep his word. He's a very hard-working guy but talks a lot hahahaha. In programming, I've only seen a few things he creates, so I think he's a good software engineer.",
+    role: "Referencia Personal",
+    company: "Comunidad Local",
+    content: "Una persona sumamente trabajadora, honesta y comprometida con su profesión. Ver los sistemas que construye y su dedicación al estudio en ingeniería de software demuestra el gran futuro y capacidad que tiene.",
     rating: 5,
     initials: "DJ"
   }
@@ -84,35 +84,57 @@ export const testimonials: Testimonial[] = [
 
 export const skills: Skills = {
   backend: [
-    { name: "Python", icon: "🐍" },
-    { name: "Java", icon: "☕" }
+    { name: "Java 17 / Spring Boot 3", icon: "☕" },
+    { name: "Arquitectura de Microservicios", icon: "🏗️" },
+    { name: "gRPC & Protocol Buffers", icon: "⚡" },
+    { name: "Spring Cloud API Gateway", icon: "🚪" },
+    { name: "Python / APIs RESTful", icon: "🐍" }
+  ],
+  cloudDevops: [
+    { name: "Microsoft Azure Container Apps", icon: "☁️" },
+    { name: "Docker & Docker Compose", icon: "🐳" },
+    { name: "GitHub Container Registry (GHCR)", icon: "📦" },
+    { name: "CI/CD & GitHub Actions", icon: "🔄" }
+  ],
+  database: [
+    { name: "PostgreSQL", icon: "🐘" },
+    { name: "Supabase (Session Pooler)", icon: "⚡" },
+    { name: "Modelado Relacional & SQL", icon: "📊" },
+    { name: "MongoDB Atlas", icon: "🍃" }
+  ],
+  aiTools: [
+    { name: "Cursor AI (Desarrollo Avanzado)", icon: "✨" },
+    { name: "Google Gemini API", icon: "🤖" },
+    { name: "Antigravity & AI Agents", icon: "🚀" },
+    { name: "Arquitectura Limpia & Hexagonal", icon: "📐" }
   ],
   frontend: [
-    { name: "JavaScript", icon: "🟨" },
     { name: "TypeScript", icon: "🔷" },
-    { name: "React/Next.js", icon: "⚛️" }
+    { name: "React.js & Next.js 14", icon: "⚛️" },
+    { name: "Tailwind CSS", icon: "🎨" },
+    { name: "Vite & Tooling Moderno", icon: "⚡" }
   ]
 };
 
 export const services: Omit<Service, 'icon'>[] = [
   {
-    title: "Backend Development",
-    description: "Robust and scalable APIs with Python and Java",
-    features: ["REST APIs", "Microservices", "Databases"]
+    title: "Arquitectura de Microservicios",
+    description: "Diseño de sistemas distribuidos, desacoplados y resilientes utilizando Spring Boot 3, gRPC y API Gateway",
+    features: ["Spring Boot 3", "gRPC / Protobuf", "API Gateway"]
   },
   {
-    title: "Databases",
-    description: "Design and optimization of relational databases",
-    features: ["MySQL", "PostgreSQL", "Optimization"]
+    title: "Cloud Computing & DevOps",
+    description: "Despliegue y orquestación de contenedores en Microsoft Azure Container Apps con pipelines de CI/CD",
+    features: ["Azure Container Apps", "Docker Compose", "GitHub Actions"]
   },
   {
-    title: "Web Development",
-    description: "Modern and responsive web applications",
-    features: ["JavaScript", "TypeScript", "React/Next.js"]
+    title: "Bases de Datos & Concurrencia",
+    description: "Diseño relacional avanzado, pool de conexiones de alta concurrencia y optimización de consultas",
+    features: ["PostgreSQL", "Supabase Pooler", "Optimización SQL"]
   },
   {
-    title: "Software Architecture",
-    description: "Design of scalable and maintainable systems",
-    features: ["Patterns", "Scalability", "Clean Code"]
+    title: "Desarrollo con Inteligencia Artificial",
+    description: "Integración de modelos LLM con Google Gemini API y desarrollo acelerado de software con Cursor AI",
+    features: ["Gemini API", "Cursor AI", "Full Stack AI"]
   }
 ];
