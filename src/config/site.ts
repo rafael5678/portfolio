@@ -1,9 +1,9 @@
-﻿export const siteConfig = {
+export const siteConfig = {
   name: "Juan Rafael Calzada González",
   title: "Juan Rafael Calzada González | Portafolio Profesional",
-  description: "Ingeniero de Software en formación (7° Semestre, UCC) especializado en Arquitectura de Microservicios con Java Spring Boot, gRPC, Cloud Computing con Microsoft Azure Container Apps, Docker, PostgreSQL/Supabase e Inteligencia Artificial (Gemini API, Cursor AI).",
+  description: "Estudiante de 7° Semestre de Ingeniería de Software en la Universidad Cooperativa de Colombia (UCC), cursando Diplomado en Arquitectura de Software. Desarrollador enfocado en arquitectura de software, arquitecturas modulares, microservicios con Spring Boot, gRPC, PostgreSQL con Supabase, Docker, Microsoft Azure y herramientas modernas como Cursor AI y Gemini API.",
   url: "https://portfolio-d8ro.vercel.app",
-  ogImage: "https://portfolio-d8ro.vercel.app/projects/triaje.svg",
+  ogImage: "https://portfolio-d8ro.vercel.app/projects/triage.png",
   links: {
     github: "https://github.com/rafael5678",
     linkedin: "https://www.linkedin.com/in/juan-rafael-calzada-65566a387",
@@ -19,8 +19,9 @@
   keywords: [
     "Juan Rafael Calzada González",
     "ingeniero de software",
-    "software engineer",
-    "arquitectura de microservicios",
+    "diplomado en arquitectura de software",
+    "arquitectura de software",
+    "arquitectura modular",
     "microservicios",
     "spring boot",
     "java 17",
@@ -48,13 +49,15 @@
   },
   location: "Tumaco, Nariño, Colombia",
   university: "Universidad Cooperativa de Colombia (UCC - 7° Semestre)",
-  experience: "7° Semestre de Ingeniería de Software",
-  projects: 3,
+  experience: "7° Semestre de Ingeniería de Software | Diplomado en Arquitectura de Software",
+  projects: 5,
   technologies: [
+    "Arquitectura Modular",
+    "Microservicios",
     "Java",
     "Spring Boot",
-    "Microservicios",
     "gRPC",
+    "FastAPI",
     "Microsoft Azure",
     "Docker",
     "PostgreSQL",

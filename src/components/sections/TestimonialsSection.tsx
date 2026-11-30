@@ -11,39 +11,39 @@ export const TestimonialsSection = () => {
   const t = translations[language].testimonials;
 
   return (
-    <section id="testimonios" className="py-16 bg-background">
-      <div className="mx-auto px-4 sm:px-6 md:px-8 lg:px-10 xl:px-12 max-w-[90%] sm:max-w-[85%] md:max-w-[80%] lg:max-w-[1200px]">
-        <div className="text-center mb-12 sm:mb-14 md:mb-16">
-          <div className="inline-flex items-center px-3 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm md:text-base border border-border rounded-full mb-3 sm:mb-4 text-foreground">
+    <section id="testimonios" className="py-14 sm:py-16 bg-background">
+      <div className="mx-auto px-4 sm:px-6 md:px-8 max-w-[1200px]">
+        <div className="text-center mb-10 sm:mb-12">
+          <div className="inline-flex items-center px-3 py-1 text-xs sm:text-sm border border-border rounded-full mb-3 text-foreground">
             {t.badge}
           </div>
-          <h2 className="mb-4 sm:mb-5 md:mb-6 text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-medium text-foreground">
+          <h2 className="mb-3 text-xl sm:text-2xl md:text-3xl font-bold text-foreground">
             {t.title}
           </h2>
-          <p className="text-muted-foreground max-w-xl sm:max-w-2xl md:max-w-2xl lg:max-w-3xl mx-auto text-base sm:text-lg md:text-xl">
+          <p className="text-muted-foreground max-w-2xl mx-auto text-xs sm:text-sm md:text-base">
             {t.subtitle}
           </p>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7 md:gap-8 lg:gap-10 max-w-5xl sm:max-w-6xl md:max-w-7xl lg:max-w-[1600px] mx-auto">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 max-w-6xl mx-auto items-stretch">
           {testimonials.map((testimonial, index) => (
             <TestimonialCard key={index} testimonial={testimonial} index={index} />
           ))}
         </div>
 
-        <div className="text-center mt-16">
-          <div className="grid grid-cols-3 gap-6 lg:gap-8 max-w-lg lg:max-w-xl mx-auto">
+        <div className="text-center mt-12">
+          <div className="grid grid-cols-3 gap-4 max-w-md mx-auto">
             <div>
-              <div className="text-2xl md:text-3xl lg:text-4xl mb-2 font-bold text-foreground">100%</div>
-              <div className="text-base md:text-lg text-muted-foreground">{t.satisfactionRate}</div>
+              <div className="text-xl sm:text-2xl font-bold text-foreground">100%</div>
+              <div className="text-xs text-muted-foreground">{t.satisfactionRate}</div>
             </div>
             <div>
-              <div className="text-2xl md:text-3xl lg:text-4xl mb-2 font-bold text-foreground">3+</div>
-              <div className="text-base md:text-lg text-muted-foreground">{t.completedProjects}</div>
+              <div className="text-xl sm:text-2xl font-bold text-foreground">3</div>
+              <div className="text-xs text-muted-foreground">{t.completedProjects}</div>
             </div>
             <div>
-              <div className="text-2xl md:text-3xl lg:text-4xl mb-2 font-bold text-foreground">2</div>
-              <div className="text-base md:text-lg text-muted-foreground">{language === 'es' ? 'Años' : 'Years'}</div>
+              <div className="text-xl sm:text-2xl font-bold text-foreground">7°</div>
+              <div className="text-xs text-muted-foreground">{language === 'es' ? 'Semestre UCC' : 'Semester UCC'}</div>
             </div>
           </div>
         </div>
@@ -63,32 +63,28 @@ const TestimonialCard = ({ testimonial, index }: TestimonialCardProps) => {
   const translatedTestimonial = t.items[index] || testimonial;
   
   return (
-    <div className="bg-card border border-border rounded-lg p-5 md:p-6 flex flex-col h-full">
-      <div className="flex items-center space-x-1 mb-5">
+    <div className="bg-card border border-border rounded-xl p-4 sm:p-5 flex flex-col h-full shadow-sm hover:border-primary/40 transition-colors">
+      <div className="flex items-center space-x-1 mb-3">
         {[...Array(testimonial.rating)].map((_, i) => (
-          <Star key={i} className="w-4 h-4 md:w-5 md:h-5 fill-yellow-400 text-yellow-400" />
+          <Star key={i} className="w-3.5 h-3.5 fill-yellow-400 text-yellow-400" />
         ))}
       </div>
       
-      <p className="text-lg md:text-xl text-muted-foreground italic mb-5 flex-grow leading-relaxed">
+      <p className="text-xs sm:text-sm text-muted-foreground italic mb-4 flex-grow leading-relaxed">
         "{translatedTestimonial.content}"
       </p>
       
-      <div className="flex items-start space-x-3 sm:space-x-4 mt-auto">
-        <div className="w-12 h-12 md:w-14 md:h-14 bg-primary text-primary-foreground rounded-full flex items-center justify-center text-base md:text-lg font-bold flex-shrink-0">
+      <div className="flex items-center space-x-3 mt-auto pt-3 border-t border-border/60">
+        <div className="w-8 h-8 sm:w-9 sm:h-9 bg-primary text-primary-foreground rounded-full flex items-center justify-center text-xs font-bold flex-shrink-0">
           {translatedTestimonial.initials}
         </div>
         <div className="min-w-0 flex-1 overflow-hidden">
-          <div className="text-base sm:text-lg md:text-xl font-semibold text-foreground break-words">{translatedTestimonial.name}</div>
-          <div className="text-sm sm:text-base md:text-lg text-muted-foreground break-words">
-            {translatedTestimonial.role}
-          </div>
-          <div className="text-sm sm:text-base md:text-lg text-muted-foreground break-words">
-            {translatedTestimonial.company}
+          <div className="text-xs sm:text-sm font-semibold text-foreground truncate">{translatedTestimonial.name}</div>
+          <div className="text-[11px] text-muted-foreground truncate">
+            {translatedTestimonial.role} • {translatedTestimonial.company}
           </div>
         </div>
       </div>
     </div>
   );
 };
-
