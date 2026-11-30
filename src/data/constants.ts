@@ -24,54 +24,62 @@ export const themes: Theme[] = [
 
 export const projects: Project[] = [
   {
-    title: "TriageIA — Triaje Hospitalario Inteligente",
-    description: "Sistema de triaje hospitalario de alta concurrencia basado en arquitectura de microservicios con Spring Boot, comunicación gRPC, pasarela API Gateway, Supabase PostgreSQL y recomendación clínica con Google Gemini AI, desplegado en Microsoft Azure Container Apps.",
-    tech: ["Java 17", "Spring Boot", "Microservicios", "gRPC", "Azure", "Supabase", "Gemini AI"],
-    status: "Completado",
+    title: "TriageIA — Triaje hospitalario",
+    description: "Urgencias por gravedad, no por orden de llegada. Microservicios con Spring Boot, gRPC y Gemini, en Azure.",
+    tech: ["Spring Boot", "gRPC", "Azure", "PostgreSQL"],
+    status: "En producción",
     type: "Microservicios",
     demoUrl: "https://triaje.rafael-hospy-ecoscan.xyz/",
-    repoUrl: "https://github.com/rafael5678/Triage_backend.git",
-    image: "/projects/triage.png"
+    repoUrl: "https://github.com/rafael5678/Triage_backend",
+    image: "/projects/triage.jpg"
   },
   {
-    title: "EcoScan — Clasificación Inteligente de Residuos",
-    description: "Plataforma web con modelos de visión artificial y machine learning para la identificación y clasificación automatizada de residuos sólidos en tiempo real, métricas de impacto ecológico y arquitectura cloud escalable.",
-    tech: ["React + Vite", "TypeScript", "Computer Vision", "Tailwind CSS", "PostgreSQL", "Cloud"],
-    status: "Completado",
-    type: "Visión Artificial",
+    title: "EcoScan — Reciclaje inteligente",
+    description: "Subes una foto del residuo y el sistema indica el contenedor correcto, con el impacto ambiental.",
+    tech: ["React", "TypeScript", "Visión artificial", "PostgreSQL"],
+    status: "En producción",
+    type: "Visión artificial",
     demoUrl: "https://ecoscan.rafael-hospy-ecoscan.xyz/",
-    repoUrl: "https://github.com/rafael5678/Reciclaje_frotend-.git",
-    image: "/projects/ecoscan.png"
+    repoUrl: "https://github.com/rafael5678/Reciclaje_frotend-",
+    image: "/projects/ecoscan.jpg"
   },
   {
-    title: "Hospy — Sistema de Gestión Hospitalaria y Farmacia",
-    description: "Sistema integral para el sector salud con gestión de historias clínicas digitales, citas médicas, módulo de farmacia con control estricto de inventarios, seguridad con autenticación multi-rol RBAC y persistencia relacional.",
-    tech: ["Next.js", "TypeScript", "Java / Spring", "PostgreSQL", "Tailwind CSS", "Seguridad RBAC"],
-    status: "Completado",
-    type: "Full Stack",
+    title: "Hospy — Hospital y farmacia",
+    description: "Citas, historia clínica y farmacia en una sola plataforma, con inventario y acceso por roles.",
+    tech: ["Next.js", "Spring", "PostgreSQL", "RBAC"],
+    status: "En producción",
+    type: "Salud",
     demoUrl: "https://hospy.rafael-hospy-ecoscan.xyz/",
-    repoUrl: "https://github.com/rafael5678/Proyecto_Hospital_Frotend.git",
-    image: "/projects/hospy.png"
+    repoUrl: "https://github.com/rafael5678/Proyecto_Hospital_Frotend",
+    image: "/projects/hospy.jpg"
   },
   {
-    title: "ECOS — Alerta Temprana Epidemiológica",
-    description: "Plataforma nacional de alerta temprana para enfermedades de alto impacto en Colombia. Combina datos abiertos, señales tempranas y modelos predictivos explicables para anticipar brotes con 2 a 4 semanas de anticipación.",
-    tech: ["Next.js", "FastAPI", "Python", "PostgreSQL", "CRISP-ML", "Machine Learning"],
-    status: "Completado",
-    type: "Salud & ML",
-    demoUrl: "https://github.com/rafael5678/ECOS",
-    repoUrl: "https://github.com/rafael5678/ECOS.git",
+    title: "ECOS — Alerta epidemiológica",
+    description: "Anticipa brotes en Colombia combinando datos abiertos y modelos que explican su predicción.",
+    tech: ["Next.js", "FastAPI", "Python", "PostgreSQL"],
+    status: "Académico",
+    type: "Salud y ML",
+    repoUrl: "https://github.com/rafael5678/ECOS",
     image: "/projects/ecos.png"
   },
   {
-    title: "PITAYA — Analítica Predictiva & Atribución de Campañas",
-    description: "Predictive Investment, Testing & Attribution for Yield Analytics. Plataforma analítica para campañas de Facebook Ads con modelos offline, inferencia con FastAPI y dashboard interactivo en Next.js 16 para optimización de presupuesto.",
-    tech: ["Next.js 16", "FastAPI", "Python 3.12", "scikit-learn", "Tailwind CSS", "Recharts"],
-    status: "Completado",
-    type: "Marketing & ML",
+    title: "PITAYA — Analítica de campañas",
+    description: "Mide qué anuncios convierten, cuánto retornan y cómo repartir el siguiente presupuesto.",
+    tech: ["Next.js", "FastAPI", "scikit-learn", "Python"],
+    status: "En producción",
+    type: "Datos",
     demoUrl: "https://pitaya-nine.vercel.app",
-    repoUrl: "https://github.com/rafael5678/PITAYA.git",
-    image: "/projects/pitaya.svg"
+    repoUrl: "https://github.com/rafael5678/PITAYA",
+    image: "/projects/pitaya.jpg"
+  },
+  {
+    title: "CrediCheck — Pruebas y mantenimiento",
+    description: "Decisión de crédito con pruebas automatizadas. Me encargué de la calidad: contratos, CI y carga.",
+    tech: ["Python", "pytest", "CI/CD", "Docker"],
+    status: "Académico",
+    type: "Calidad",
+    repoUrl: "https://github.com/Juan-Camilo-Martinez-B/creditos_pm",
+    image: "/projects/credicheck.jpg"
   }
 ];
 
@@ -115,8 +123,8 @@ export const skills: Skills = {
   cloudDevops: [
     { name: "Microsoft Azure (Container Apps)", icon: "☁️" },
     { name: "Docker & Docker Compose", icon: "🐳" },
-    { name: "GitHub Container Registry (GHCR)", icon: "📦" },
-    { name: "CI/CD & GitHub Actions", icon: "🔄" }
+    { name: "CI/CD con GitHub Actions", icon: "🔄" },
+    { name: "Pruebas: pytest, contrato y carga", icon: "🧪" }
   ],
   database: [
     { name: "PostgreSQL", icon: "🐘" },
@@ -127,8 +135,8 @@ export const skills: Skills = {
   aiTools: [
     { name: "Cursor AI (Desarrollo Avanzado)", icon: "✨" },
     { name: "Google Gemini API", icon: "🤖" },
-    { name: "Antigravity & AI Agents", icon: "🚀" },
-    { name: "Diseño Guiado por el Dominio (DDD)", icon: "🧩" }
+    { name: "Modelos de ML y visión artificial", icon: "👁️" },
+    { name: "Diseño guiado por el dominio (DDD)", icon: "🧩" }
   ],
   frontend: [
     { name: "TypeScript", icon: "🔷" },

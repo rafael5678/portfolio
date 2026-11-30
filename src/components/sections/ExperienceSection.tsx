@@ -77,8 +77,8 @@ export const ExperienceSection = () => {
               <div className="text-xs text-muted-foreground">{language === 'es' ? 'Diplomado Arquitectura' : 'Architecture Diploma'}</div>
             </div>
             <div>
-              <div className="text-xl sm:text-2xl font-bold text-foreground">3</div>
-              <div className="text-xs text-muted-foreground">{language === 'es' ? 'Proyectos en Producción' : 'Live Platforms'}</div>
+              <div className="text-xl sm:text-2xl font-bold text-foreground">4</div>
+              <div className="text-xs text-muted-foreground">{language === 'es' ? 'Sitios en línea' : 'Live sites'}</div>
             </div>
             <div>
               <div className="text-xl sm:text-2xl font-bold text-foreground">100%</div>

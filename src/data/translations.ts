@@ -16,8 +16,8 @@ export const translations = {
     },
     // Hero Section
     hero: {
-      badge: 'Ingeniero de Software en Formación | Diplomado en Arquitectura de Software',
-      description: 'Estudiante de 7° Semestre de Ingeniería de Software en la Universidad Cooperativa de Colombia (UCC), cursando Diplomado en Arquitectura de Software. Desarrollador enfocado en arquitecturas modulares, microservicios con Java Spring Boot, comunicación con gRPC, bases de datos PostgreSQL con Supabase, Docker, Microsoft Azure y herramientas modernas como Cursor AI y Google Gemini API. Creador de plataformas web en producción con dominios personalizados activos.',
+      badge: 'Ingeniería de Software · Diplomado en Arquitectura',
+      description: 'Estudiante de 7.° semestre en la Universidad Cooperativa de Colombia. Curso el Diplomado en Arquitectura de Software y construyo sistemas en producción: microservicios, bases de datos y aplicaciones con inteligencia artificial.',
       viewProjects: 'Ver Proyectos',
       contact: 'Contactar',
       moreInfo: 'Conocer más',
@@ -28,7 +28,7 @@ export const translations = {
       title: 'Mi CV Profesional',
       description: 'Explora o descarga mi currículum actualizado con mi formación académica, proyectos en producción, competencias en arquitectura y desarrollo de software.',
       cvTitle: 'Currículum Vitae',
-      role: 'Ingeniero de Software en Formación | Diplomado en Arquitectura de Software',
+      role: 'Estudiante de Ingeniería de Software · Diplomado en Arquitectura',
       download: 'Descargar CV',
       preview: 'Vista Previa Digital',
       format: 'Formato',
@@ -39,9 +39,9 @@ export const translations = {
     cvPreview: {
       title: 'Currículum Vitae — Juan Rafael Calzada González',
       downloadPDF: 'Descargar PDF / Imprimir',
-      roleTitle: 'Ingeniero de Software en Formación | Diplomado en Arquitectura de Software',
+      roleTitle: 'Estudiante de Ingeniería de Software · Diplomado en Arquitectura',
       profile: 'Perfil Profesional',
-      profileText: 'Estudiante de 7° Semestre de Ingeniería de Software en la Universidad Cooperativa de Colombia (UCC), actualmente cursando Diplomado en Arquitectura de Software. Formación práctica en diseño de arquitecturas modulares, microservicios empresariales con Java 17 y Spring Boot 3, comunicación gRPC/Protobuf, orquestación con Docker y despliegue en Microsoft Azure Container Apps. Experiencia en administración de PostgreSQL con Supabase (pooling de conexiones) e integración de flujos modernos con Cursor AI y Google Gemini API. Creador de plataformas web activas en producción con dominios propios.',
+      profileText: 'Estudiante de 7.° semestre de Ingeniería de Software en la UCC, cursando el Diplomado en Arquitectura de Software. Trabajo arquitectura modular y hexagonal, microservicios con Spring Boot, bases de datos PostgreSQL y despliegue en Azure. Construyo con Cursor y tengo plataformas en línea con dominio propio.',
       quote: '"Construyendo software con bases sólidas de ingeniería, arquitecturas modulares y enfoque en la solución real de problemas."',
       skills: 'Competencias Técnicas',
       languages: 'Lenguajes de Programación',
@@ -68,8 +68,8 @@ export const translations = {
       title: 'Conoce mi trayectoria y enfoque',
       subtitle: 'Estudiante de ingeniería enfocado en buenas prácticas, diseño arquitectónico y desarrollo de software moderno.',
       myStory: 'Mi Historia y Formación',
-      story1: 'Soy Juan Rafael Calzada González, estudiante de 7° Semestre de Ingeniería de Software en la Universidad Cooperativa de Colombia (UCC). Actualmente profundizo mis conocimientos realizando un Diplomado en Arquitectura de Software para dominar tanto arquitecturas modulares como sistemas distribuidos.',
-      story2: 'He construido y desplegado en producción plataformas reales como TriageIA (microservicios hospitalarios con gRPC y Azure), EcoScan (visión artificial) y Hospy (gestión hospitalaria y farmacia). Utilizo activamente herramientas de última generación como Cursor AI para potenciar y acelerar el ciclo de desarrollo de software.',
+      story1: 'Soy Juan Rafael Calzada González, estudiante de 7.° semestre de Ingeniería de Software en la Universidad Cooperativa de Colombia. En el Diplomado en Arquitectura de Software estoy trabajando arquitecturas modulares, hexagonales y de microservicios.',
+      story2: 'Tengo en línea TriageIA, EcoScan y Hospy, cada uno con su dominio. También están ECOS, PITAYA y CrediCheck, el proyecto de pruebas y mantenimiento. Desarrollo y reviso el código con Cursor.',
       story3: 'En lo personal, practico artes marciales (taekwondo) y baloncesto, disciplinas que me aportan constancia, enfoque y trabajo en equipo. También me gusta leer manga, novelas, escuchar salsa y analizar historias de misterio.',
       personalInfo: 'Información Clave',
       location: 'Tumaco, Nariño, Colombia',
@@ -86,45 +86,51 @@ export const translations = {
     projects: {
       badge: 'Proyectos y Sistemas',
       title: 'Mis Proyectos Desarrollados',
-      subtitle: 'Plataformas completas desarrolladas de extremo a extremo, con código fuente y demos en vivo.',
-      moreProjects: '¿Quieres explorar el código fuente de mis sistemas?',
-      viewOnGithub: 'Ver repositorios en GitHub',
+      subtitle: 'Seis sistemas. Cuatro están en línea. El resumen cabe en la tarjeta.',
+      moreProjects: 'El código de cada sistema está en GitHub.',
+      viewOnGithub: 'Ver repositorios',
       code: 'Código',
-      demo: 'Ver Demo / Sitio',
-      completed: 'Completado',
+      demo: 'Sitio',
+      completed: 'En producción',
       inProgress: 'En desarrollo',
-      academic: 'Ingeniería',
+      academic: 'Académico',
       personal: 'Producción',
       items: [
         {
-          title: 'TriageIA — Triaje Hospitalario Inteligente',
-          description: 'Sistema de triaje hospitalario de alta concurrencia basado en arquitectura de microservicios con Spring Boot 3, comunicación gRPC, Spring Cloud Gateway, persistencia PostgreSQL en Supabase, motor de recomendación clínica con Google Gemini API y despliegue en Microsoft Azure Container Apps.',
-          status: 'En Producción',
+          title: 'TriageIA — Triaje hospitalario',
+          description: 'Urgencias por gravedad, no por orden de llegada. Microservicios con Spring Boot, gRPC y Gemini, en Azure.',
+          status: 'En producción',
           type: 'Microservicios'
         },
         {
-          title: 'EcoScan — Clasificación de Residuos con Visión Artificial',
-          description: 'Plataforma web de sostenibilidad urbana que utiliza modelos de visión computacional y machine learning para la identificación y clasificación automática de residuos sólidos reciclables en tiempo real, con trazabilidad de impacto ambiental.',
-          status: 'En Producción',
-          type: 'Visión Artificial'
+          title: 'EcoScan — Reciclaje inteligente',
+          description: 'Subes una foto del residuo y el sistema indica el contenedor correcto, con el impacto ambiental.',
+          status: 'En producción',
+          type: 'Visión artificial'
         },
         {
-          title: 'Hospy — Gestión Hospitalaria y Farmacia Digital',
-          description: 'Plataforma integral para centros de salud con gestión de expedientes clínicos digitales, reserva de citas, inventario y dispensación farmacéutica con control de stock, seguridad RBAC por roles y persistencia optimizada.',
-          status: 'En Producción',
-          type: 'Full Stack'
+          title: 'Hospy — Hospital y farmacia',
+          description: 'Citas, historia clínica y farmacia en una sola plataforma, con inventario y acceso por roles.',
+          status: 'En producción',
+          type: 'Salud'
         },
         {
-          title: 'ECOS — Alerta Temprana Epidemiológica',
-          description: 'Plataforma nacional de alerta temprana para enfermedades de alto impacto en Colombia. Combina datos abiertos, señales tempranas y modelos predictivos explicables para anticipar brotes con 2 a 4 semanas de anticipación.',
-          status: 'Completado',
-          type: 'Salud & ML'
+          title: 'ECOS — Alerta epidemiológica',
+          description: 'Anticipa brotes en Colombia combinando datos abiertos y modelos que explican su predicción.',
+          status: 'Académico',
+          type: 'Salud y ML'
         },
         {
-          title: 'PITAYA — Analítica Predictiva & Atribución de Campañas',
-          description: 'Plataforma analítica para campañas de Facebook Ads con modelos offline, inferencia con FastAPI y dashboard interactivo en Next.js 16 para optimización y distribución de presupuesto publicitario.',
-          status: 'En Producción',
-          type: 'Marketing & ML'
+          title: 'PITAYA — Analítica de campañas',
+          description: 'Mide qué anuncios convierten, cuánto retornan y cómo repartir el siguiente presupuesto.',
+          status: 'En producción',
+          type: 'Datos'
+        },
+        {
+          title: 'CrediCheck — Pruebas y mantenimiento',
+          description: 'Decisión de crédito con pruebas automatizadas. Me encargué de la calidad: contratos, CI y carga.',
+          status: 'Académico',
+          type: 'Calidad'
         }
       ]
     },
@@ -169,7 +175,7 @@ export const translations = {
         period: '2022 - Actualidad',
         company: 'Universidad Cooperativa de Colombia (UCC)',
         description: 'Formación académica orientada a arquitectura modular, microservicios, bases de datos avanzadas, desarrollo backend y metodologías de ingeniería.',
-        achievement1: 'Cursando Diplomado especializado en Arquitectura de Software',
+        achievement1: 'Cursando el Diplomado en Arquitectura de Software',
         achievement2: 'Aplicación práctica de patrones de diseño, DDD y Clean Architecture',
         achievement3: 'Uso avanzado de herramientas de asistencia como Cursor AI',
       },
@@ -177,8 +183,8 @@ export const translations = {
         role: 'Desarrollador de Software y Arquitectura',
         title: 'Desarrollo de Software y Arquitectura en Producción',
         period: '2024 - 2026',
-        company: 'Proyectos Desarrollados (TriageIA, EcoScan, Hospy, ECOS, PITAYA)',
-        description: 'Diseño, construcción y despliegue de plataformas con dominios personalizados y modelos predictivos, utilizando Spring Boot, gRPC, FastAPI, PostgreSQL y Azure.',
+        company: 'TriageIA, EcoScan, Hospy, ECOS, PITAYA y CrediCheck',
+        description: 'TriageIA, EcoScan, Hospy y PITAYA están publicados. ECOS y CrediCheck cierran el trabajo de datos y de calidad de software.',
         achievement1: 'Arquitectura de microservicios con 4 servicios independientes y API Gateway',
         achievement2: 'Modelos de machine learning, visión artificial y analítica de datos',
         achievement3: 'Dominios personalizados activos y operando en la nube',
@@ -278,7 +284,7 @@ export const translations = {
       title: 'Hitos en Mi Formación',
       subtitle: 'Avances alcanzados en mi carrera académica, despliegues en la nube y desarrollo de sistemas reales.',
       achievement1Title: 'Proyectos en Producción & ML',
-      achievement1Desc: 'Despliegue y operación de sistemas completos con dominios propios (TriageIA, EcoScan, Hospy, ECOS, PITAYA).',
+      achievement1Desc: 'TriageIA, EcoScan y Hospy con dominio propio, y PITAYA publicado. ECOS y CrediCheck completan el conjunto.',
       achievement2Title: 'Arquitectura de Microservicios',
       achievement2Desc: 'Implementación práctica de microservicios con Spring Boot 3, gRPC y Azure Container Apps.',
       achievement3Title: 'Diplomado en Arquitectura de Software',
@@ -326,8 +332,8 @@ export const translations = {
     },
     // Hero Section
     hero: {
-      badge: 'Software Engineer in Training | Diploma in Software Architecture',
-      description: '7th Semester Software Engineering student at Universidad Cooperativa de Colombia (UCC), pursuing a Diploma in Software Architecture. Developer focused on modular architectures, microservices with Java Spring Boot, gRPC communication, PostgreSQL with Supabase, Docker, Microsoft Azure, and modern tools like Cursor AI and Google Gemini API. Creator of production web platforms running on active custom domains.',
+      badge: 'Software Engineering · Diploma in Architecture',
+      description: '7th-semester Software Engineering student at Universidad Cooperativa de Colombia. I am taking the Diploma in Software Architecture and I build production systems: microservices, databases, and AI applications.',
       viewProjects: 'View Projects',
       contact: 'Contact Me',
       moreInfo: 'Learn More',
@@ -338,7 +344,7 @@ export const translations = {
       title: 'My Professional Resume',
       description: 'Explore or download my updated resume showcasing my academic education, production projects, architecture skills, and software development experience.',
       cvTitle: 'Curriculum Vitae',
-      role: 'Software Engineer in Training | Diploma in Software Architecture',
+      role: 'Software Engineering Student · Diploma in Architecture',
       download: 'Download Resume',
       preview: 'Digital Preview',
       format: 'Format',
@@ -349,9 +355,9 @@ export const translations = {
     cvPreview: {
       title: 'Curriculum Vitae — Juan Rafael Calzada González',
       downloadPDF: 'Download PDF / Print',
-      roleTitle: 'Software Engineer in Training | Diploma in Software Architecture',
+      roleTitle: 'Software Engineering Student · Diploma in Architecture',
       profile: 'Professional Profile',
-      profileText: '7th-semester Software Engineering student at Universidad Cooperativa de Colombia (UCC), currently completing a Diploma in Software Architecture. Practical experience in modular design, enterprise microservices with Java 17 and Spring Boot 3, gRPC/Protobuf, Docker container orchestration, and deployment on Microsoft Azure Container Apps. Experienced with PostgreSQL on Supabase (connection pooling) and AI-assisted workflows using Cursor AI and Google Gemini API. Creator of production platforms on active custom domains.',
+      profileText: '7th-semester Software Engineering student at UCC, completing a Diploma in Software Architecture. I work with modular and hexagonal architecture, Spring Boot microservices, PostgreSQL, and Azure. I build with Cursor and run platforms on my own domains.',
       quote: '"Building software with solid engineering principles, modular architectures, and a focus on real-world impact."',
       skills: 'Technical Skills',
       languages: 'Programming Languages',
@@ -378,8 +384,8 @@ export const translations = {
       title: 'My Journey & Focus',
       subtitle: 'Engineering student dedicated to software architecture, clean patterns, and modern development workflows.',
       myStory: 'My Story & Education',
-      story1: 'I am Juan Rafael Calzada González, a 7th-semester Software Engineering student at Universidad Cooperativa de Colombia (UCC). I am currently completing a Diploma in Software Architecture to deepen my knowledge of modular architectures and distributed systems.',
-      story2: 'I have built and deployed production platforms such as TriageIA (hospital microservices with gRPC and Azure), EcoScan (computer vision), and Hospy (hospital and pharmacy management). I actively use modern AI-assisted workflows like Cursor AI to enhance development speed and code quality.',
+      story1: 'I am Juan Rafael Calzada González, a 7th-semester Software Engineering student at Universidad Cooperativa de Colombia. In the Diploma in Software Architecture I am working on modular, hexagonal, and microservice architectures.',
+      story2: 'TriageIA, EcoScan, and Hospy are online, each on its own domain. ECOS, PITAYA, and CrediCheck — the testing and maintenance project — are part of the same body of work. I build and review the code with Cursor.',
       story3: 'Outside engineering, I practice martial arts (taekwondo) and basketball, which bring me discipline, focus, and teamwork. I also enjoy reading novels, manga, listening to salsa, and analyzing mystery stories.',
       personalInfo: 'Key Information',
       location: 'Tumaco, Nariño, Colombia',
@@ -396,45 +402,51 @@ export const translations = {
     projects: {
       badge: 'Projects & Platforms',
       title: 'My Developed Projects',
-      subtitle: 'Full-stack platforms built end-to-end with open source code and live demos.',
-      moreProjects: 'Want to inspect the source code of my systems?',
-      viewOnGithub: 'View repositories on GitHub',
+      subtitle: 'Six systems. Four are online. Each summary fits on the card.',
+      moreProjects: 'The source of each system is on GitHub.',
+      viewOnGithub: 'View repositories',
       code: 'Code',
-      demo: 'Live Demo',
-      completed: 'Completed',
-      inProgress: 'In development',
-      academic: 'Engineering',
+      demo: 'Site',
+      completed: 'Live',
+      inProgress: 'In progress',
+      academic: 'Academic',
       personal: 'Production',
       items: [
         {
-          title: 'TriageIA — Intelligent Hospital Triage System',
-          description: 'High-concurrency hospital triage system based on a microservices architecture with Spring Boot 3, gRPC communication, Spring Cloud Gateway, Supabase PostgreSQL persistence, clinical AI recommendations via Google Gemini API, and deployed on Microsoft Azure Container Apps.',
-          status: 'In Production',
+          title: 'TriageIA — Hospital triage',
+          description: 'Emergency care by severity, not arrival time. Spring Boot microservices, gRPC, and Gemini, on Azure.',
+          status: 'Live',
           type: 'Microservices'
         },
         {
-          title: 'EcoScan — AI-Powered Waste Classification',
-          description: 'Urban sustainability web platform leveraging computer vision and machine learning models for real-time automated recyclable solid waste classification, with environmental metrics tracking.',
-          status: 'In Production',
-          type: 'Computer Vision'
+          title: 'EcoScan — Smart recycling',
+          description: 'Upload a photo of the waste and the system tells you the right bin, plus the environmental impact.',
+          status: 'Live',
+          type: 'Computer vision'
         },
         {
-          title: 'Hospy — Hospital Management & Pharmacy System',
-          description: 'Comprehensive healthcare system featuring electronic medical records, appointment scheduling, automated pharmacy inventory with strict stock control, role-based RBAC security, and relational persistence.',
-          status: 'In Production',
-          type: 'Full Stack'
+          title: 'Hospy — Hospital and pharmacy',
+          description: 'Appointments, clinical records, and pharmacy in one platform, with stock control and role-based access.',
+          status: 'Live',
+          type: 'Healthcare'
         },
         {
-          title: 'ECOS — Epidemiological Early Warning System',
-          description: 'National early warning platform for high-impact diseases in Colombia. Combines open data, early signals, and explainable predictive models to anticipate outbreaks 2 to 4 weeks in advance.',
-          status: 'Completed',
-          type: 'Health & ML'
+          title: 'ECOS — Outbreak early warning',
+          description: 'Anticipates outbreaks in Colombia by combining open data with models that explain their prediction.',
+          status: 'Academic',
+          type: 'Health and ML'
         },
         {
-          title: 'PITAYA — Predictive Analytics & Ad Attribution',
-          description: 'Analytical platform for Facebook Ads campaigns featuring offline models, FastAPI inference, and an interactive Next.js 16 dashboard for budget attribution and optimization.',
-          status: 'In Production',
-          type: 'Marketing & ML'
+          title: 'PITAYA — Campaign analytics',
+          description: 'Shows which ads convert, what they return, and how to split the next budget.',
+          status: 'Live',
+          type: 'Data'
+        },
+        {
+          title: 'CrediCheck — Testing and maintenance',
+          description: 'Credit decision with automated tests. I owned quality: contract tests, CI, and load tests.',
+          status: 'Academic',
+          type: 'Quality'
         }
       ]
     },
@@ -479,7 +491,7 @@ export const translations = {
         period: '2022 - Present',
         company: 'Universidad Cooperativa de Colombia (UCC)',
         description: 'Academic education focused on modular architectures, microservices, advanced databases, backend development, and engineering principles.',
-        achievement1: 'Pursuing specialized Diploma in Software Architecture',
+        achievement1: 'Pursuing the Diploma in Software Architecture',
         achievement2: 'Hands-on design patterns, DDD, and Clean Architecture',
         achievement3: 'Advanced use of modern tools like Cursor AI',
       },
@@ -487,8 +499,8 @@ export const translations = {
         role: 'Software Developer',
         title: 'Production Software Development & Architecture',
         period: '2024 - 2026',
-        company: 'Developed Projects (TriageIA, EcoScan, Hospy, ECOS, PITAYA)',
-        description: 'Design, development, and cloud deployment of platforms with custom domains and predictive models, utilizing Spring Boot, gRPC, FastAPI, PostgreSQL, and Azure.',
+        company: 'TriageIA, EcoScan, Hospy, ECOS, PITAYA, and CrediCheck',
+        description: 'TriageIA, EcoScan, Hospy, and PITAYA are published. ECOS and CrediCheck cover the data and software-quality work.',
         achievement1: 'Microservices architecture with 4 independent services and API Gateway',
         achievement2: 'Machine learning, computer vision, and data analytics models',
         achievement3: 'Live custom domains operating in the cloud',
@@ -588,7 +600,7 @@ export const translations = {
       title: 'Milestones in My Education',
       subtitle: 'Progress achieved in my academic path, cloud deployments, and software development.',
       achievement1Title: 'Live Platforms & ML Projects',
-      achievement1Desc: 'Deployment and operation of complete systems (TriageIA, EcoScan, Hospy, ECOS, PITAYA).',
+      achievement1Desc: 'TriageIA, EcoScan, and Hospy on their own domains, plus PITAYA online. ECOS and CrediCheck complete the set.',
       achievement2Title: 'Microservices Architecture',
       achievement2Desc: 'Hands-on implementation of microservices with Spring Boot 3, gRPC, and Azure Container Apps.',
       achievement3Title: 'Diploma in Software Architecture',

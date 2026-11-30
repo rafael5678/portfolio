@@ -11,8 +11,8 @@ export const GitHubStatsSection = () => {
 
   // Handler para abrir los repositorios de contribuciones
   const openContributions = () => {
-    window.open('https://github.com/Nicolas-12000/NotaNova', '_blank');
-    window.open('https://github.com/Juan-Camilo-Martinez-B/AntivirusFinal', '_blank');
+    window.open('https://github.com/rafael5678/Triage_backend', '_blank');
+    window.open('https://github.com/rafael5678/Reciclaje_frotend-', '_blank');
   };
 
   const stats = [
@@ -162,7 +162,7 @@ export const GitHubStatsSection = () => {
           <div className="grid md:grid-cols-2 gap-6">
             {/* NotaNova Project */}
             <a
-              href="https://github.com/Nicolas-12000/NotaNova"
+              href="https://github.com/rafael5678/Triage_backend"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-card border border-border rounded-lg p-6 hover:shadow-lg transition-all hover:-translate-y-1 block"
@@ -172,7 +172,7 @@ export const GitHubStatsSection = () => {
                   <div className="p-2 rounded-lg bg-purple-100 dark:bg-purple-900/20 text-purple-600 dark:text-purple-400 mr-3">
                     <Users className="w-5 h-5" />
                   </div>
-                  <h4 className="text-lg font-medium text-foreground">NotaNova</h4>
+                  <h4 className="text-lg font-medium text-foreground">TriageIA</h4>
                 </div>
                 <GitCommit className="w-4 h-4 text-muted-foreground" />
               </div>
@@ -182,19 +182,17 @@ export const GitHubStatsSection = () => {
               <div className="flex items-center justify-between">
                 <div className="flex flex-wrap gap-2">
                   <span className="inline-flex items-center px-2 py-1 text-sm font-medium rounded-full bg-secondary text-secondary-foreground">
-                    Python
+                    Java
                   </span>
                   <span className="inline-flex items-center px-2 py-1 text-sm font-medium rounded-full bg-secondary text-secondary-foreground">
-                    Django
+                    gRPC
                   </span>
                 </div>
-                <span className="text-sm font-medium text-muted-foreground">2 {t.commitsLabel}</span>
               </div>
             </a>
 
-            {/* Antivirus Project */}
             <a
-              href="https://github.com/Juan-Camilo-Martinez-B/AntivirusFinal"
+              href="https://github.com/rafael5678/Reciclaje_frotend-"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-card border border-border rounded-lg p-6 hover:shadow-lg transition-all hover:-translate-y-1 block"
@@ -204,7 +202,7 @@ export const GitHubStatsSection = () => {
                   <div className="p-2 rounded-lg bg-green-100 dark:bg-green-900/20 text-green-600 dark:text-green-400 mr-3">
                     <Users className="w-5 h-5" />
                   </div>
-                  <h4 className="text-lg font-medium text-foreground">Antivirus</h4>
+                  <h4 className="text-lg font-medium text-foreground">EcoScan</h4>
                 </div>
                 <GitCommit className="w-4 h-4 text-muted-foreground" />
               </div>
@@ -214,13 +212,12 @@ export const GitHubStatsSection = () => {
               <div className="flex items-center justify-between">
                 <div className="flex flex-wrap gap-2">
                   <span className="inline-flex items-center px-2 py-1 text-sm font-medium rounded-full bg-secondary text-secondary-foreground">
-                    Java
+                    React
                   </span>
                   <span className="inline-flex items-center px-2 py-1 text-sm font-medium rounded-full bg-secondary text-secondary-foreground">
                     TypeScript
                   </span>
                 </div>
-                <span className="text-sm font-medium text-muted-foreground">33 {t.commitsLabel}</span>
               </div>
             </a>
           </div>

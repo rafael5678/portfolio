@@ -14,27 +14,26 @@ export const HeroSection = ({ onSectionClick }: HeroSectionProps) => {
   const t = translations[language].hero;
 
   return (
-    <section id="inicio" className="min-h-screen flex items-center justify-center bg-background">
+    <section id="inicio" className="min-h-screen flex items-center justify-center bg-background bg-[radial-gradient(ellipse_at_top,var(--color-secondary),var(--color-background)_58%)]">
       <div className="mx-auto px-4 sm:px-6 md:px-8 py-8 sm:py-10 max-w-[90%] sm:max-w-[85%] md:max-w-[80%] lg:max-w-[950px]">
         <div className="text-center max-w-2xl sm:max-w-3xl mx-auto">
-          <div className="inline-flex items-center px-3 py-1 text-xs sm:text-sm font-medium border border-border rounded-full mb-3 text-primary bg-primary/5">
+          <div className="inline-flex items-center px-3 py-1 text-xs sm:text-sm font-medium border border-border rounded-full mb-4 text-primary bg-background">
             {t.badge}
           </div>
-          <h1 className="mb-3 text-2xl sm:text-3xl md:text-4xl text-foreground font-bold tracking-tight">
+          <h1 className="mb-5 text-3xl sm:text-4xl md:text-[2.75rem] text-foreground font-bold tracking-tight leading-tight">
             Juan Rafael Calzada González
           </h1>
-          <div className="mb-4">
-            <div className="w-32 h-44 sm:w-36 sm:h-48 md:w-44 md:h-56 mx-auto mb-3 bg-gradient-to-br from-primary to-primary/60 border-2 border-border overflow-hidden shadow-lg rounded-full">
-              {/* Foto de perfil profesional */}
+          <div className="mb-5">
+            <div className="w-36 h-44 sm:w-40 sm:h-48 mx-auto overflow-hidden rounded-[1.75rem] border border-border shadow-md bg-muted">
               <img 
                 src="/profile-photo.jpg" 
                 alt="Juan Rafael Calzada González" 
-                className="w-full h-full object-cover object-center"
+                className="w-full h-full object-cover object-[center_18%]"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                   const parent = e.currentTarget.parentElement;
                   if (parent) {
-                    parent.innerHTML = '<div class="w-full h-full flex items-center justify-center"><span class="text-white text-xl sm:text-2xl font-bold">JRCG</span></div>';
+                    parent.innerHTML = '<div class="w-full h-full flex items-center justify-center"><span class="text-foreground text-xl sm:text-2xl font-bold">JRCG</span></div>';
                   }
                 }}
               />

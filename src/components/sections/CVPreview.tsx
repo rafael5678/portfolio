@@ -143,7 +143,7 @@ export const CVPreview = ({ isOpen, onClose, language }: CVPreviewProps) => {
                 JUAN RAFAEL CALZADA GONZÁLEZ
               </h1>
               <p className="text-xs sm:text-sm font-semibold text-primary mt-0.5">
-                Ingeniero de Software en Formación | Diplomado en Arquitectura de Software
+                {t.roleTitle}
               </p>
               
               <div className="flex flex-wrap gap-x-3.5 gap-y-1 mt-2.5 text-[11px] sm:text-xs text-muted-foreground">
@@ -177,7 +177,7 @@ export const CVPreview = ({ isOpen, onClose, language }: CVPreviewProps) => {
                 Perfil Profesional
               </h2>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                Estudiante de 7° Semestre de Ingeniería de Software en la Universidad Cooperativa de Colombia (UCC), actualmente cursando <strong>Diplomado en Arquitectura de Software</strong>. Formación práctica orientada a <strong>Arquitecturas Modulares</strong>, desarrollo de <strong>Microservicios con Java 17 y Spring Boot 3</strong>, comunicación gRPC con Protocol Buffers, orquestación con Docker y despliegue en la nube en Microsoft Azure Container Apps. Experiencia demostrada en administración de bases de datos PostgreSQL con Supabase (pooling de conexiones de alta demanda) e integración de flujos ágiles asistidos por IA (Cursor AI, Google Gemini API). Creador y mantenedor de 3 plataformas web activas en producción con dominios personalizados propios.
+                {t.profileText}
               </p>
             </div>
 
@@ -190,103 +190,47 @@ export const CVPreview = ({ isOpen, onClose, language }: CVPreviewProps) => {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
                 <div className="bg-card/70 border border-border rounded-lg p-2.5">
                   <div className="font-semibold text-foreground mb-0.5">Arquitectura & Backend</div>
-                  <div className="text-muted-foreground">Arquitectura Modular y Monolitos Modulares, Microservicios, Arquitectura Hexagonal, Clean Code, DDD, Java 17/21, Spring Boot 3, Spring Cloud Gateway, gRPC, Protocol Buffers, APIs REST, Python.</div>
+                  <div className="text-muted-foreground">Arquitectura modular, hexagonal y de microservicios. Java, Spring Boot 3, gRPC, API Gateway, Python y FastAPI.</div>
                 </div>
                 <div className="bg-card/70 border border-border rounded-lg p-2.5">
                   <div className="font-semibold text-foreground mb-0.5">Cloud Computing & DevOps</div>
-                  <div className="text-muted-foreground">Microsoft Azure (Container Apps, ACR), Docker & Docker Compose, GitHub Actions (CI/CD), GitHub Container Registry (GHCR).</div>
+                  <div className="text-muted-foreground">Azure Container Apps, Docker, GitHub Actions, pytest, pruebas de contrato y de carga.</div>
                 </div>
                 <div className="bg-card/70 border border-border rounded-lg p-2.5">
                   <div className="font-semibold text-foreground mb-0.5">Bases de Datos & Persistencia</div>
-                  <div className="text-muted-foreground">PostgreSQL, Supabase (Session Pooler para alta demanda), Modelado Relacional y Normalización, Optimización de Consultas SQL, MongoDB Atlas.</div>
+                  <div className="text-muted-foreground">PostgreSQL, Supabase, modelado relacional, SQL y MongoDB.</div>
                 </div>
                 <div className="bg-card/70 border border-border rounded-lg p-2.5">
                   <div className="font-semibold text-foreground mb-0.5">Inteligencia Artificial & Frontend</div>
-                  <div className="text-muted-foreground">Cursor AI (Desarrollo Avanzado Asistido), Google Gemini API, Antigravity, TypeScript, React.js, Next.js 14, Tailwind CSS, Vite.</div>
+                  <div className="text-muted-foreground">Cursor, Gemini, modelos de ML y visión artificial, TypeScript, React y Next.js.</div>
                 </div>
               </div>
             </div>
 
-            {/* Proyectos Insignia en Producción */}
             <div>
               <h2 className="text-xs sm:text-sm font-bold text-foreground uppercase tracking-wider border-b border-border/80 pb-1 mb-2.5 flex items-center">
                 <Award className="w-3.5 h-3.5 mr-1.5 text-primary" />
-                Proyectos Insignia en Producción (Dominios Propios Activos)
+                Proyectos
               </h2>
-              <div className="space-y-3 text-xs">
-                {/* TriageIA */}
-                <div className="border-l-2 border-primary pl-3">
-                  <div className="flex flex-wrap items-baseline justify-between gap-1">
-                    <h3 className="font-bold text-foreground text-xs sm:text-sm">
-                      TriageIA — Sistema Hospitalario Inteligente de Urgencias
-                    </h3>
-                    <a 
-                      href="https://triaje.rafael-hospy-ecoscan.xyz/" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="text-primary hover:underline font-mono text-[11px] inline-flex items-center"
-                    >
-                      triaje.rafael-hospy-ecoscan.xyz <ExternalLink className="w-2.5 h-2.5 ml-0.5" />
-                    </a>
+              <div className="space-y-2.5 text-xs">
+                {[
+                  ['TriageIA — Triaje hospitalario', 'En producción', 'https://triaje.rafael-hospy-ecoscan.xyz/', 'Spring Boot, gRPC, Azure y Gemini. La urgencia se atiende por gravedad.'],
+                  ['EcoScan — Reciclaje inteligente', 'En producción', 'https://ecoscan.rafael-hospy-ecoscan.xyz/', 'Visión artificial para indicar el contenedor y el impacto ambiental.'],
+                  ['Hospy — Hospital y farmacia', 'En producción', 'https://hospy.rafael-hospy-ecoscan.xyz/', 'Citas, historia clínica, inventario de farmacia y acceso por roles.'],
+                  ['PITAYA — Analítica de campañas', 'En producción', 'https://pitaya-nine.vercel.app', 'FastAPI y Next.js para medir retorno y repartir presupuesto publicitario.'],
+                  ['ECOS — Alerta epidemiológica', 'Académico', 'https://github.com/rafael5678/ECOS', 'Datos abiertos y modelos explicables para anticipar brotes en Colombia.'],
+                  ['CrediCheck — Pruebas y mantenimiento', 'Académico', 'https://github.com/Juan-Camilo-Martinez-B/creditos_pm', 'Calidad del sistema: pruebas de contrato, integración continua y carga.'],
+                ].map(([name, state, href, detail]) => (
+                  <div key={name} className="border-l-2 border-primary pl-3">
+                    <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
+                      <h3 className="font-bold text-foreground text-xs sm:text-sm">{name}</h3>
+                      <a href={href} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline text-[11px] inline-flex items-center">
+                        {state} <ExternalLink className="w-2.5 h-2.5 ml-0.5" />
+                      </a>
+                    </div>
+                    <p className="text-muted-foreground mt-0.5">{detail}</p>
                   </div>
-                  <p className="text-[11px] font-semibold text-muted-foreground mt-0.5">
-                    Spring Boot 3 | gRPC | Spring Cloud Gateway | Azure Container Apps | Supabase PostgreSQL | Gemini AI
-                  </p>
-                  <ul className="list-disc list-inside mt-1 space-y-0.5 text-muted-foreground">
-                    <li>Arquitectura de 4 microservicios independientes: <code className="text-foreground">ms-pacientes-auth</code>, <code className="text-foreground">ms-evaluacion-triaje</code>, <code className="text-foreground">ms-ia-recomendacion</code> y <code className="text-foreground">ms-cola-espera</code>.</li>
-                    <li>Comunicación inter-servicios de alta velocidad mediante gRPC con contratos tipados en Protocol Buffers y puerta de enlace con Spring Cloud Gateway.</li>
-                    <li>Persistencia optimizada en Supabase PostgreSQL con Session Pooler para soportar picos de concurrencia hospitalaria.</li>
-                    <li>Recomendación clínica asistida integrando Google Gemini API con cuotas y resiliencia.</li>
-                  </ul>
-                </div>
-
-                {/* EcoScan */}
-                <div className="border-l-2 border-emerald-500 pl-3">
-                  <div className="flex flex-wrap items-baseline justify-between gap-1">
-                    <h3 className="font-bold text-foreground text-xs sm:text-sm">
-                      EcoScan — Clasificación Inteligente de Residuos Sólidos
-                    </h3>
-                    <a 
-                      href="https://ecoscan.rafael-hospy-ecoscan.xyz/" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="text-emerald-500 hover:underline font-mono text-[11px] inline-flex items-center"
-                    >
-                      ecoscan.rafael-hospy-ecoscan.xyz <ExternalLink className="w-2.5 h-2.5 ml-0.5" />
-                    </a>
-                  </div>
-                  <p className="text-[11px] font-semibold text-muted-foreground mt-0.5">
-                    React + Vite | TypeScript | Computer Vision | PostgreSQL | Tailwind CSS
-                  </p>
-                  <ul className="list-disc list-inside mt-1 space-y-0.5 text-muted-foreground">
-                    <li>Plataforma web con modelos de visión por computador para identificación automatizada de materiales reciclables.</li>
-                    <li>Métricas de impacto ecológico y cálculo de reducción de huella de carbono en tiempo real.</li>
-                  </ul>
-                </div>
-
-                {/* Hospy */}
-                <div className="border-l-2 border-blue-500 pl-3">
-                  <div className="flex flex-wrap items-baseline justify-between gap-1">
-                    <h3 className="font-bold text-foreground text-xs sm:text-sm">
-                      Hospy — Sistema de Gestión Hospitalaria y Farmacia
-                    </h3>
-                    <a 
-                      href="https://hospy.rafael-hospy-ecoscan.xyz/" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="text-blue-500 hover:underline font-mono text-[11px] inline-flex items-center"
-                    >
-                      hospy.rafael-hospy-ecoscan.xyz <ExternalLink className="w-2.5 h-2.5 ml-0.5" />
-                    </a>
-                  </div>
-                  <p className="text-[11px] font-semibold text-muted-foreground mt-0.5">
-                    Next.js 14 | TypeScript | Spring / Java | PostgreSQL | Seguridad RBAC
-                  </p>
-                  <ul className="list-disc list-inside mt-1 space-y-0.5 text-muted-foreground">
-                    <li>Gestión completa de historias clínicas digitales, citas médicas y flujo de pacientes.</li>
-                    <li>Módulo farmacéutico automatizado con control de dispensación, lotes y stock en tiempo real con seguridad basada en roles (RBAC).</li>
-                  </ul>
-                </div>
+                ))}
               </div>
             </div>
 

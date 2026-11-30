@@ -7,12 +7,12 @@ const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
   title: 'Juan Rafael Calzada González - Portfolio',
-  description: 'Professional portfolio of Juan Rafael Calzada González - Software Engineer specialized in Backend Development',
-  keywords: 'developer, software, backend, python, java, javascript, typescript, react, nextjs',
+  description: 'Portafolio de Juan Rafael Calzada González, estudiante de Ingeniería de Software y diplomado en Arquitectura de Software.',
+  keywords: 'Juan Rafael Calzada González, ingeniería de software, arquitectura de software, microservicios, spring boot, postgresql',
   authors: [{ name: 'Juan Rafael Calzada González' }],
   openGraph: {
-    title: 'Juan Rafael Calzada González - Portfolio',
-    description: 'Software Engineer specialized in Backend Development',
+    title: 'Juan Rafael Calzada González - Portafolio',
+    description: 'Estudiante de Ingeniería de Software. Diplomado en Arquitectura de Software.',
     type: 'website',
   },
 };
@@ -23,7 +23,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="es" suppressHydrationWarning>
       <head>
         <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
         <script
