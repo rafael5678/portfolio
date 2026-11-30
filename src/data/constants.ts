@@ -80,6 +80,86 @@ export const projects: Project[] = [
     type: "Calidad",
     repoUrl: "https://github.com/Juan-Camilo-Martinez-B/creditos_pm",
     image: "/projects/credicheck.jpg"
+  },
+  {
+    title: "VETA — Minería de datos",
+    description: "Glucosa, energía y dólar en un mismo observatorio: miles de registros descritos y modelados.",
+    tech: ["JavaScript", "Series de tiempo", "Modelos"],
+    status: "En producción",
+    type: "Datos",
+    demoUrl: "https://glucosa-chi.vercel.app",
+    repoUrl: "https://github.com/rafael5678/Glucosa_dolar_mineria_datos",
+    image: "/projects/veta.jpg"
+  },
+  {
+    title: "CineStream",
+    description: "Catálogo de streaming para explorar películas y abrir el reproductor.",
+    tech: ["TypeScript", "React", "Catálogo"],
+    status: "En producción",
+    type: "Streaming",
+    demoUrl: "https://streming-web.vercel.app",
+    repoUrl: "https://github.com/rafael5678/Streming_web-",
+    image: "/projects/cinestream.jpg"
+  },
+  {
+    title: "Ciudad Viva",
+    description: "Simulación de evacuación urbana con varios hilos, rutas y emergencias en tiempo real.",
+    tech: ["Angular", "Web Workers", "TypeScript"],
+    status: "En producción",
+    type: "Simulación",
+    demoUrl: "https://ciudad-v-iva.vercel.app",
+    repoUrl: "https://github.com/rafael5678/Ciudad_VIva",
+    image: "/projects/ciudadviva.jpg"
+  },
+  {
+    title: "IA Task Manager",
+    description: "Tareas con voz, imágenes y respuestas de inteligencia artificial, con acceso por rol.",
+    tech: ["TypeScript", "IA", "Roles"],
+    status: "En producción",
+    type: "Productividad",
+    demoUrl: "https://ia-tareas.vercel.app",
+    repoUrl: "https://github.com/rafael5678/ia_tareas",
+    image: "/projects/tareas.jpg"
+  },
+  {
+    title: "RunTracker",
+    description: "Mapa de entrenamiento con rutas, distancia y tiempo para salir a correr.",
+    tech: ["TypeScript", "Leaflet", "Mapas"],
+    status: "En producción",
+    type: "Mapas",
+    demoUrl: "https://routes-flame-six.vercel.app",
+    repoUrl: "https://github.com/rafael5678/routes",
+    image: "/projects/runtracker.jpg"
+  },
+  {
+    title: "MiPyme Marruecos",
+    description: "Costeo, compras colectivas y banco comunitario, con el panel apoyado en un backend.",
+    tech: ["NestJS", "TypeScript", "Datos"],
+    status: "En producción",
+    type: "Gestión",
+    demoUrl: "https://institucional-lilac.vercel.app",
+    repoUrl: "https://github.com/rafael5678/institucional",
+    image: "/projects/mipyme.jpg"
+  },
+  {
+    title: "CristalLux",
+    description: "Sitio de una empresa de limpieza de cristales: servicios, galería y contacto.",
+    tech: ["TypeScript", "Web"],
+    status: "En producción",
+    type: "Web",
+    demoUrl: "https://info-cristal-lux.vercel.app",
+    repoUrl: "https://github.com/rafael5678/Info_Cristal_lux",
+    image: "/projects/cristallux.jpg"
+  },
+  {
+    title: "VoltBarrio",
+    description: "Lecturas de energía firmadas y guardadas en PostgreSQL, sin repetir el mismo intervalo.",
+    tech: ["Go", "PostgreSQL", "Ed25519"],
+    status: "En producción",
+    type: "Comunidad",
+    demoUrl: "https://voltbarrio.vercel.app",
+    repoUrl: "https://github.com/rafael5678/taller_Gr",
+    image: "/projects/voltbarrio.jpg"
   }
 ];
 
@@ -88,7 +168,7 @@ export const testimonials: Testimonial[] = [
     name: "José Cotes",
     role: "Colega Universitario",
     company: "Universidad de Nariño (UDENAR)",
-    content: "Juan Rafael es un estudiante y futuro ingeniero de software con gran dedicación a la arquitectura y desarrollo backend. Su capacidad para estructurar sistemas, microservicios y desplegar en la nube demuestra un alto compromiso y calidad.",
+    content: "Juan Rafael es un ingeniero de software con gran dedicación a la arquitectura y el desarrollo backend. Su capacidad para estructurar sistemas, microservicios y desplegar en la nube demuestra un alto compromiso y calidad.",
     rating: 5,
     initials: "JC"
   },

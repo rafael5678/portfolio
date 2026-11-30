@@ -16,8 +16,8 @@ export const translations = {
     },
     // Hero Section
     hero: {
-      badge: 'Ingeniería de Software · Diplomado en Arquitectura',
-      description: 'Estudiante de 7.° semestre en la Universidad Cooperativa de Colombia. Curso el Diplomado en Arquitectura de Software y construyo sistemas en producción: microservicios, bases de datos y aplicaciones con inteligencia artificial.',
+      badge: 'Ingeniero de Software · Diplomado en Arquitectura',
+      description: 'Ingeniero de Software. Diplomado en Arquitectura de Software. Construyo sistemas en producción: microservicios, bases de datos y aplicaciones con inteligencia artificial. Universidad Cooperativa de Colombia.',
       viewProjects: 'Ver Proyectos',
       contact: 'Contactar',
       moreInfo: 'Conocer más',
@@ -28,7 +28,7 @@ export const translations = {
       title: 'Mi CV Profesional',
       description: 'Explora o descarga mi currículum actualizado con mi formación académica, proyectos en producción, competencias en arquitectura y desarrollo de software.',
       cvTitle: 'Currículum Vitae',
-      role: 'Estudiante de Ingeniería de Software · Diplomado en Arquitectura',
+      role: 'Ingeniero de Software · Diplomado en Arquitectura',
       download: 'Descargar CV',
       preview: 'Vista Previa Digital',
       format: 'Formato',
@@ -39,9 +39,9 @@ export const translations = {
     cvPreview: {
       title: 'Currículum Vitae — Juan Rafael Calzada González',
       downloadPDF: 'Descargar PDF / Imprimir',
-      roleTitle: 'Estudiante de Ingeniería de Software · Diplomado en Arquitectura',
+      roleTitle: 'Ingeniero de Software · Diplomado en Arquitectura',
       profile: 'Perfil Profesional',
-      profileText: 'Estudiante de 7.° semestre de Ingeniería de Software en la UCC, cursando el Diplomado en Arquitectura de Software. Trabajo arquitectura modular y hexagonal, microservicios con Spring Boot, bases de datos PostgreSQL y despliegue en Azure. Construyo con Cursor y tengo plataformas en línea con dominio propio.',
+      profileText: 'Ingeniero de Software en la Universidad Cooperativa de Colombia, en el cierre de la carrera y del Diplomado en Arquitectura de Software. Trabajo arquitectura modular y hexagonal, microservicios con Spring Boot, bases de datos y despliegue en Azure y Vercel. Construyo con Cursor.',
       quote: '"Construyendo software con bases sólidas de ingeniería, arquitecturas modulares y enfoque en la solución real de problemas."',
       skills: 'Competencias Técnicas',
       languages: 'Lenguajes de Programación',
@@ -66,15 +66,15 @@ export const translations = {
     about: {
       badge: 'Sobre Mí',
       title: 'Conoce mi trayectoria y enfoque',
-      subtitle: 'Estudiante de ingeniería enfocado en buenas prácticas, diseño arquitectónico y desarrollo de software moderno.',
+      subtitle: 'Ingeniero de software enfocado en arquitectura, datos y sistemas que ya están en línea.',
       myStory: 'Mi Historia y Formación',
-      story1: 'Soy Juan Rafael Calzada González, estudiante de 7.° semestre de Ingeniería de Software en la Universidad Cooperativa de Colombia. En el Diplomado en Arquitectura de Software estoy trabajando arquitecturas modulares, hexagonales y de microservicios.',
-      story2: 'Tengo en línea TriageIA, EcoScan y Hospy, cada uno con su dominio. También están ECOS, PITAYA y CrediCheck, el proyecto de pruebas y mantenimiento. Desarrollo y reviso el código con Cursor.',
+      story1: 'Soy Juan Rafael Calzada González, ingeniero de software. En el Diplomado en Arquitectura de Software trabajo arquitecturas modulares, hexagonales y de microservicios, y estoy cerrando la carrera en la Universidad Cooperativa de Colombia.',
+      story2: 'En línea están TriageIA, EcoScan y Hospy, con dominio propio, y también PITAYA, VETA, CineStream, Ciudad Viva, IA Task Manager, RunTracker, MiPyme Marruecos, CristalLux y VoltBarrio. ECOS y CrediCheck cierran el trabajo de datos y de calidad. Desarrollo con Cursor.',
       story3: 'En lo personal, practico artes marciales (taekwondo) y baloncesto, disciplinas que me aportan constancia, enfoque y trabajo en equipo. También me gusta leer manga, novelas, escuchar salsa y analizar historias de misterio.',
       personalInfo: 'Información Clave',
       location: 'Tumaco, Nariño, Colombia',
       age: '20 años',
-      currentlyStudying: 'Estudiante de 7° Semestre & Diplomado en Arquitectura',
+      currentlyStudying: 'Diplomado en Arquitectura de Software · UCC',
       university: 'Universidad Cooperativa de Colombia (UCC)',
       interests: 'Áreas de Interés',
       interest1: 'Arquitectura Modular & Microservicios',
@@ -86,7 +86,7 @@ export const translations = {
     projects: {
       badge: 'Proyectos y Sistemas',
       title: 'Mis Proyectos Desarrollados',
-      subtitle: 'Seis sistemas. Cuatro están en línea. El resumen cabe en la tarjeta.',
+      subtitle: '14 sistemas con datos, modelos o una aplicación en línea. En GitHub hay 69 repositorios públicos y 657 commits.',
       moreProjects: 'El código de cada sistema está en GitHub.',
       viewOnGithub: 'Ver repositorios',
       code: 'Código',
@@ -131,6 +131,54 @@ export const translations = {
           description: 'Decisión de crédito con pruebas automatizadas. Me encargué de la calidad: contratos, CI y carga.',
           status: 'Académico',
           type: 'Calidad'
+        },
+        {
+          title: 'VETA — Minería de datos',
+          description: 'Glucosa, energía y dólar en un mismo observatorio: miles de registros descritos y modelados.',
+          status: 'En producción',
+          type: 'Datos'
+        },
+        {
+          title: 'CineStream',
+          description: 'Catálogo de streaming para explorar películas y abrir el reproductor.',
+          status: 'En producción',
+          type: 'Streaming'
+        },
+        {
+          title: 'Ciudad Viva',
+          description: 'Simulación de evacuación urbana con varios hilos, rutas y emergencias en tiempo real.',
+          status: 'En producción',
+          type: 'Simulación'
+        },
+        {
+          title: 'IA Task Manager',
+          description: 'Tareas con voz, imágenes y respuestas de inteligencia artificial, con acceso por rol.',
+          status: 'En producción',
+          type: 'Productividad'
+        },
+        {
+          title: 'RunTracker',
+          description: 'Mapa de entrenamiento con rutas, distancia y tiempo para salir a correr.',
+          status: 'En producción',
+          type: 'Mapas'
+        },
+        {
+          title: 'MiPyme Marruecos',
+          description: 'Costeo, compras colectivas y banco comunitario, con el panel apoyado en un backend.',
+          status: 'En producción',
+          type: 'Gestión'
+        },
+        {
+          title: 'CristalLux',
+          description: 'Sitio de una empresa de limpieza de cristales: servicios, galería y contacto.',
+          status: 'En producción',
+          type: 'Web'
+        },
+        {
+          title: 'VoltBarrio',
+          description: 'Lecturas de energía firmadas y guardadas en PostgreSQL, sin repetir el mismo intervalo.',
+          status: 'En producción',
+          type: 'Comunidad'
         }
       ]
     },
@@ -146,7 +194,7 @@ export const translations = {
           name: 'José Cotes',
           role: 'Colega Universitario',
           company: 'Universidad de Nariño (UDENAR)',
-          content: 'Juan Rafael es un estudiante y futuro ingeniero de software con gran dedicación a la arquitectura y desarrollo backend. Su capacidad para estructurar sistemas, microservicios y desplegar en la nube demuestra un alto compromiso y calidad.',
+          content: 'Juan Rafael es un ingeniero de software con gran dedicación a la arquitectura y el desarrollo backend. Su capacidad para estructurar sistemas, microservicios y desplegar en la nube demuestra un alto compromiso y calidad.',
           initials: 'JC'
         },
         {
@@ -171,7 +219,7 @@ export const translations = {
       title: 'Trayectoria y Proyectos',
       subtitle: 'Evolución práctica en formación académica, arquitectura de software y proyectos en la nube.',
       education: {
-        title: 'Ingeniería de Software (7° Semestre) & Diplomado en Arquitectura',
+        title: 'Ingeniería de Software y Diplomado en Arquitectura',
         period: '2022 - Actualidad',
         company: 'Universidad Cooperativa de Colombia (UCC)',
         description: 'Formación académica orientada a arquitectura modular, microservicios, bases de datos avanzadas, desarrollo backend y metodologías de ingeniería.',
@@ -264,11 +312,11 @@ export const translations = {
     githubStats: {
       badge: 'Estadísticas de GitHub',
       title: 'Actividad y Repositorios',
-      subtitle: 'Métricas de código y contribuciones en proyectos de ingeniería.',
+      subtitle: '657 commits públicos y 69 repositorios en GitHub. Aquí se cuentan los sistemas, no los regalos personales.',
       commits: 'Commits',
       repositories: 'Repositorios',
       projects: 'Proyectos',
-      contributions: 'Contribuciones',
+      contributions: 'Sitios en línea',
       activityTitle: 'Actividad Reciente',
       viewGithub: 'Ver GitHub',
       languages: 'Tecnologías Principales',
@@ -332,8 +380,8 @@ export const translations = {
     },
     // Hero Section
     hero: {
-      badge: 'Software Engineering · Diploma in Architecture',
-      description: '7th-semester Software Engineering student at Universidad Cooperativa de Colombia. I am taking the Diploma in Software Architecture and I build production systems: microservices, databases, and AI applications.',
+      badge: 'Software Engineer · Diploma in Architecture',
+      description: 'Software engineer. Diploma in Software Architecture. I build production systems: microservices, databases, and AI applications. Universidad Cooperativa de Colombia.',
       viewProjects: 'View Projects',
       contact: 'Contact Me',
       moreInfo: 'Learn More',
@@ -344,7 +392,7 @@ export const translations = {
       title: 'My Professional Resume',
       description: 'Explore or download my updated resume showcasing my academic education, production projects, architecture skills, and software development experience.',
       cvTitle: 'Curriculum Vitae',
-      role: 'Software Engineering Student · Diploma in Architecture',
+      role: 'Software Engineer · Diploma in Architecture',
       download: 'Download Resume',
       preview: 'Digital Preview',
       format: 'Format',
@@ -355,9 +403,9 @@ export const translations = {
     cvPreview: {
       title: 'Curriculum Vitae — Juan Rafael Calzada González',
       downloadPDF: 'Download PDF / Print',
-      roleTitle: 'Software Engineering Student · Diploma in Architecture',
+      roleTitle: 'Software Engineer · Diploma in Architecture',
       profile: 'Professional Profile',
-      profileText: '7th-semester Software Engineering student at UCC, completing a Diploma in Software Architecture. I work with modular and hexagonal architecture, Spring Boot microservices, PostgreSQL, and Azure. I build with Cursor and run platforms on my own domains.',
+      profileText: 'Software engineer at Universidad Cooperativa de Colombia, closing the degree and the Diploma in Software Architecture. I work with modular and hexagonal architecture, Spring Boot microservices, databases, and deployment on Azure and Vercel. I build with Cursor.',
       quote: '"Building software with solid engineering principles, modular architectures, and a focus on real-world impact."',
       skills: 'Technical Skills',
       languages: 'Programming Languages',
@@ -373,7 +421,7 @@ export const translations = {
       exp2: 'Developed EcoScan recycling platform featuring automated Computer Vision waste classification and cloud deployment',
       exp3: 'Built Hospy healthcare management system covering digital medical records, pharmacy inventory, and RBAC security',
       education: 'Education',
-      degree: 'B.S. in Software Engineering (7th Semester) & Diploma in Software Architecture',
+      degree: 'Software Engineering & Diploma in Software Architecture',
       school: 'Universidad Cooperativa de Colombia (UCC)',
       footer: 'Curriculum Vitae — Juan Rafael Calzada González',
       footerUpdated: 'Updated 2026',
@@ -382,15 +430,15 @@ export const translations = {
     about: {
       badge: 'About Me',
       title: 'My Journey & Focus',
-      subtitle: 'Engineering student dedicated to software architecture, clean patterns, and modern development workflows.',
+      subtitle: 'Software engineer focused on architecture, data, and systems that are already online.',
       myStory: 'My Story & Education',
-      story1: 'I am Juan Rafael Calzada González, a 7th-semester Software Engineering student at Universidad Cooperativa de Colombia. In the Diploma in Software Architecture I am working on modular, hexagonal, and microservice architectures.',
-      story2: 'TriageIA, EcoScan, and Hospy are online, each on its own domain. ECOS, PITAYA, and CrediCheck — the testing and maintenance project — are part of the same body of work. I build and review the code with Cursor.',
+      story1: 'I am Juan Rafael Calzada González, a software engineer. In the Diploma in Software Architecture I work on modular, hexagonal, and microservice architectures, and I am closing the degree at Universidad Cooperativa de Colombia.',
+      story2: 'TriageIA, EcoScan, and Hospy are online on their own domains, along with PITAYA, VETA, CineStream, Ciudad Viva, IA Task Manager, RunTracker, MiPyme Marruecos, CristalLux, and VoltBarrio. ECOS and CrediCheck cover the data and quality work. I build with Cursor.',
       story3: 'Outside engineering, I practice martial arts (taekwondo) and basketball, which bring me discipline, focus, and teamwork. I also enjoy reading novels, manga, listening to salsa, and analyzing mystery stories.',
       personalInfo: 'Key Information',
       location: 'Tumaco, Nariño, Colombia',
       age: '20 years old',
-      currentlyStudying: '7th Semester Student & Architecture Diploma',
+      currentlyStudying: 'Diploma in Software Architecture · UCC',
       university: 'Universidad Cooperativa de Colombia (UCC)',
       interests: 'Focus Areas',
       interest1: 'Modular Architecture & Microservices',
@@ -402,7 +450,7 @@ export const translations = {
     projects: {
       badge: 'Projects & Platforms',
       title: 'My Developed Projects',
-      subtitle: 'Six systems. Four are online. Each summary fits on the card.',
+      subtitle: '14 systems with data, models, or a live application. GitHub has 69 public repositories and 657 commits.',
       moreProjects: 'The source of each system is on GitHub.',
       viewOnGithub: 'View repositories',
       code: 'Code',
@@ -447,6 +495,54 @@ export const translations = {
           description: 'Credit decision with automated tests. I owned quality: contract tests, CI, and load tests.',
           status: 'Academic',
           type: 'Quality'
+        },
+        {
+          title: 'VETA — Data mining',
+          description: 'Glucose, energy, and the dollar in one observatory: thousands of records described and modeled.',
+          status: 'Live',
+          type: 'Data'
+        },
+        {
+          title: 'CineStream',
+          description: 'A streaming catalog for browsing films and opening the player.',
+          status: 'Live',
+          type: 'Streaming'
+        },
+        {
+          title: 'Ciudad Viva',
+          description: 'Urban evacuation simulation with multiple threads, routes, and live emergencies.',
+          status: 'Live',
+          type: 'Simulation'
+        },
+        {
+          title: 'IA Task Manager',
+          description: 'Tasks with voice, images, and AI replies, with access split by role.',
+          status: 'Live',
+          type: 'Productivity'
+        },
+        {
+          title: 'RunTracker',
+          description: 'A training map with routes, distance, and time for going out to run.',
+          status: 'Live',
+          type: 'Maps'
+        },
+        {
+          title: 'MiPyme Marruecos',
+          description: 'Costing, group purchasing, and a community fund, with the panel backed by an API.',
+          status: 'Live',
+          type: 'Operations'
+        },
+        {
+          title: 'CristalLux',
+          description: 'Site for a glass-cleaning company: services, gallery, and contact.',
+          status: 'Live',
+          type: 'Web'
+        },
+        {
+          title: 'VoltBarrio',
+          description: 'Signed energy readings stored in PostgreSQL, without repeating the same interval.',
+          status: 'Live',
+          type: 'Community'
         }
       ]
     },
@@ -462,7 +558,7 @@ export const translations = {
           name: 'José Cotes',
           role: 'University Colleague',
           company: 'Universidad de Nariño (UDENAR)',
-          content: 'Juan Rafael is a dedicated student and software engineer with great enthusiasm for architecture and backend development. His ability to structure systems, microservices, and deploy to the cloud reflects solid engineering commitment.',
+          content: 'Juan Rafael is a software engineer with real dedication to architecture and backend development. His ability to structure systems, microservices, and deploy to the cloud reflects solid engineering commitment.',
           initials: 'JC'
         },
         {
@@ -487,7 +583,7 @@ export const translations = {
       title: 'Milestones & Trajectory',
       subtitle: 'Practical evolution in academic training, software architecture, and cloud projects.',
       education: {
-        title: 'B.S. in Software Engineering (7th Semester) & Architecture Diploma',
+        title: 'Software Engineering and Diploma in Architecture',
         period: '2022 - Present',
         company: 'Universidad Cooperativa de Colombia (UCC)',
         description: 'Academic education focused on modular architectures, microservices, advanced databases, backend development, and engineering principles.',
@@ -580,11 +676,11 @@ export const translations = {
     githubStats: {
       badge: 'GitHub Stats',
       title: 'Activity & Repositories',
-      subtitle: 'Code metrics and contributions in engineering projects.',
+      subtitle: '657 public commits and 69 repositories on GitHub. These numbers count the systems, not personal gifts.',
       commits: 'Commits',
       repositories: 'Repositories',
       projects: 'Projects',
-      contributions: 'Contributions',
+      contributions: 'Live sites',
       activityTitle: 'Recent Activity',
       viewGithub: 'View GitHub',
       languages: 'Core Technologies',

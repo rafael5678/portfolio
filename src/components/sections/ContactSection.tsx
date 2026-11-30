@@ -232,10 +232,10 @@ export const ContactSection = () => {
             <div className="mt-6 p-5 md:p-6 bg-accent/50 border border-border rounded-lg">
               <h4 className="mb-3 text-base md:text-lg font-bold text-foreground">Disponibilidad</h4>
                 <p className="text-base md:text-lg text-muted-foreground mb-4">
-                Estudiante activo. Disponible para proyectos de aprendizaje y colaboración.
+                Disponible para proyectos y colaboración.
               </p>
               <div className="flex space-x-2">
-                <span className="text-base md:text-lg px-3 py-1.5 bg-secondary text-secondary-foreground rounded-md">Estudiante</span>
+                <span className="text-base md:text-lg px-3 py-1.5 bg-secondary text-secondary-foreground rounded-md">Ingeniero de Software</span>
                 <span className="text-base md:text-lg px-3 py-1.5 bg-secondary text-secondary-foreground rounded-md">Proyectos</span>
               </div>
             </div>

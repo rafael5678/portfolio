@@ -9,39 +9,33 @@ export const GitHubStatsSection = () => {
   const { language } = useLanguage();
   const t = translations[language].githubStats;
 
-  // Handler para abrir los repositorios de contribuciones
-  const openContributions = () => {
-    window.open('https://github.com/rafael5678/Triage_backend', '_blank');
-    window.open('https://github.com/rafael5678/Reciclaje_frotend-', '_blank');
-  };
-
   const stats = [
     {
       icon: <GitCommit className="w-5 h-5" />,
-      value: "194",
+      value: "657",
       label: t.commits,
       color: "text-green-500",
       link: "https://github.com/rafael5678"
     },
     {
       icon: <GitBranch className="w-5 h-5" />,
-      value: "17",
+      value: "69",
       label: t.repositories,
       color: "text-blue-500",
       link: "https://github.com/rafael5678?tab=repositories"
     },
     {
       icon: <Activity className="w-5 h-5" />,
-      value: "3",
+      value: "14",
       label: t.projects,
       color: "text-purple-500"
     },
     {
       icon: <Star className="w-5 h-5" />,
-      value: "2",
+      value: "12",
       label: t.contributions,
       color: "text-yellow-500",
-      onClick: openContributions
+      link: "https://github.com/rafael5678?tab=repositories"
     }
   ];
 

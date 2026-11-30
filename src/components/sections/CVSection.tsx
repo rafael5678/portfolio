@@ -79,7 +79,7 @@ export const CVSection = () => {
                   {t.role}
                 </p>
                 <p className="text-xs text-muted-foreground mt-0.5">
-                  Universidad Cooperativa de Colombia (UCC - 7° Semestre)
+                  Universidad Cooperativa de Colombia (UCC)
                 </p>
               </div>
 

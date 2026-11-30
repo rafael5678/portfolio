@@ -7,12 +7,12 @@ const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
   title: 'Juan Rafael Calzada González - Portfolio',
-  description: 'Portafolio de Juan Rafael Calzada González, estudiante de Ingeniería de Software y diplomado en Arquitectura de Software.',
+  description: 'Portafolio de Juan Rafael Calzada González, ingeniero de software y diplomado en Arquitectura de Software.',
   keywords: 'Juan Rafael Calzada González, ingeniería de software, arquitectura de software, microservicios, spring boot, postgresql',
   authors: [{ name: 'Juan Rafael Calzada González' }],
   openGraph: {
     title: 'Juan Rafael Calzada González - Portafolio',
-    description: 'Estudiante de Ingeniería de Software. Diplomado en Arquitectura de Software.',
+    description: 'Ingeniero de Software. Diplomado en Arquitectura de Software.',
     type: 'website',
   },
 };

@@ -67,7 +67,7 @@ export const AboutSection = () => {
                   </div>
                   <div className="min-w-0 flex-1 overflow-hidden">
                     <div className="text-xs text-muted-foreground font-medium">{language === 'es' ? 'Universidad y Programa' : 'University & Degree'}</div>
-                    <div className="text-xs sm:text-sm font-medium text-foreground">{t.university} (7° Semestre)</div>
+                    <div className="text-xs sm:text-sm font-medium text-foreground">{t.university}</div>
                   </div>
                 </div>
               </div>

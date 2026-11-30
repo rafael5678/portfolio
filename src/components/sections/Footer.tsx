@@ -9,7 +9,7 @@ export const Footer = () => {
           <div>
             <h3 className="text-lg sm:text-xl mb-1 font-bold text-foreground">Juan Rafael Calzada González</h3>
             <p className="text-xs sm:text-sm text-muted-foreground">
-              Estudiante de Ingeniería de Software · Diplomado en Arquitectura
+              Ingeniero de Software · Diplomado en Arquitectura
             </p>
           </div>
 

@@ -220,6 +220,14 @@ export const CVPreview = ({ isOpen, onClose, language }: CVPreviewProps) => {
                   ['PITAYA — Analítica de campañas', 'En producción', 'https://pitaya-nine.vercel.app', 'FastAPI y Next.js para medir retorno y repartir presupuesto publicitario.'],
                   ['ECOS — Alerta epidemiológica', 'Académico', 'https://github.com/rafael5678/ECOS', 'Datos abiertos y modelos explicables para anticipar brotes en Colombia.'],
                   ['CrediCheck — Pruebas y mantenimiento', 'Académico', 'https://github.com/Juan-Camilo-Martinez-B/creditos_pm', 'Calidad del sistema: pruebas de contrato, integración continua y carga.'],
+                  ['VETA — Minería de datos', 'En producción', 'https://glucosa-chi.vercel.app', 'Glucosa, energía y dólar: miles de registros descritos y modelados.'],
+                  ['CineStream', 'En producción', 'https://streming-web.vercel.app', 'Catálogo de streaming y reproductor.'],
+                  ['Ciudad Viva', 'En producción', 'https://ciudad-v-iva.vercel.app', 'Simulación de evacuación urbana con varios hilos.'],
+                  ['IA Task Manager', 'En producción', 'https://ia-tareas.vercel.app', 'Tareas con voz, imágenes e inteligencia artificial.'],
+                  ['RunTracker', 'En producción', 'https://routes-flame-six.vercel.app', 'Mapa de rutas, distancia y tiempo para entrenar.'],
+                  ['MiPyme Marruecos', 'En producción', 'https://institucional-lilac.vercel.app', 'Costeo, compras colectivas y banco comunitario.'],
+                  ['CristalLux', 'En producción', 'https://info-cristal-lux.vercel.app', 'Sitio de servicios, galería y contacto.'],
+                  ['VoltBarrio', 'En producción', 'https://voltbarrio.vercel.app', 'Lecturas de energía firmadas en PostgreSQL.'],
                 ].map(([name, state, href, detail]) => (
                   <div key={name} className="border-l-2 border-primary pl-3">
                     <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
@@ -249,7 +257,7 @@ export const CVPreview = ({ isOpen, onClose, language }: CVPreviewProps) => {
                 </div>
                 <div className="flex flex-wrap justify-between items-baseline">
                   <div>
-                    <span className="font-bold text-foreground">Ingeniería de Software (7° Semestre en curso)</span> — Universidad Cooperativa de Colombia (UCC)
+                    <span className="font-bold text-foreground">Ingeniería de Software</span> — Universidad Cooperativa de Colombia (UCC), cierre de carrera
                   </div>
                   <span className="text-muted-foreground text-[11px]">2022 - Presente</span>
                 </div>

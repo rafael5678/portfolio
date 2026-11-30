@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "Juan Rafael Calzada González",
   title: "Juan Rafael Calzada González | Portafolio Profesional",
-  description: "Estudiante de 7.° semestre de Ingeniería de Software en la UCC. Cursa el Diplomado en Arquitectura de Software y construye sistemas en producción: microservicios, bases de datos y aplicaciones con inteligencia artificial.",
+  description: "Ingeniero de Software. Diplomado en Arquitectura de Software. Construye sistemas en producción: microservicios, bases de datos y aplicaciones con inteligencia artificial. Universidad Cooperativa de Colombia.",
   url: "https://portfolio-d8ro.vercel.app",
   ogImage: "https://portfolio-d8ro.vercel.app/projects/triage.jpg",
   links: {
@@ -49,8 +49,8 @@ export const siteConfig = {
   },
   location: "Tumaco, Nariño, Colombia",
   university: "Universidad Cooperativa de Colombia (UCC - 7° Semestre)",
-  experience: "7° Semestre de Ingeniería de Software | Diplomado en Arquitectura de Software",
-  projects: 6,
+  experience: "Ingeniero de Software | Diplomado en Arquitectura de Software",
+  projects: 14,
   technologies: [
     "Arquitectura Modular",
     "Microservicios",
