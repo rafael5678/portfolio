@@ -69,9 +69,8 @@ export const GitHubStatsSection = () => {
               <div 
                 className={cn(
                   "bg-card border border-border rounded-lg p-4 md:p-6 hover:shadow-lg transition-all hover:-translate-y-1",
-                  (stat.onClick || stat.link) && 'cursor-pointer'
+                  stat.link && 'cursor-pointer'
                 )}
-                onClick={stat.onClick}
               >
                 <div className={cn(
                   "inline-flex p-2 md:p-3 rounded-lg bg-secondary mb-3",
@@ -88,12 +87,6 @@ export const GitHubStatsSection = () => {
               </div>
             );
 
-            // Si tiene onClick, usar div con el handler
-            if (stat.onClick) {
-              return <div key={index}>{StatCard}</div>;
-            }
-
-            // Si tiene link, usar anchor
             return stat.link ? (
               <a
                 key={index}
